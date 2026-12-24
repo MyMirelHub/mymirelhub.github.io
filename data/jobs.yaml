@@ -15,9 +15,9 @@
   role: "Platform Engineer"
   dates: "2023 to 2025, UK remote"
   points:
+    - "4,000+ services in the developer portal I created."
     - "Designed and ran an AWS, GCP and Kubernetes platform for data-intensive geoscience work, with KEDA autoscaling."
     - "Wrote Go operators connecting Jira, Entra and GitLab."
-    - "Created a developer portal covering more than 4,000 services."
 - id: squiz
   company: "Squiz"
   role: "DevOps Engineer"
@@ -30,7 +30,7 @@
   role: "Site Reliability Engineer"
   dates: "2022, UK remote"
   points:
-    - "First SRE hire. Built observability from scratch and cut recovery time from hours to minutes."
+    - "Cut recovery time from hours to minutes, by building observability from scratch as the first SRE hire."
     - "Set up SLOs, on-call runbooks and post-mortems."
 - id: igs
   company: "Intelligent Growth Solutions"
@@ -43,4 +43,4 @@
   role: "Site Reliability Engineer"
   dates: "2019 to 2020, London"
   points:
-    - "One of a two-person platform team, from the first client to 40% of UK mortgage searches."
+    - "40% of UK mortgage searches ran on our platform by the end. We started with one client and a platform team of two."
