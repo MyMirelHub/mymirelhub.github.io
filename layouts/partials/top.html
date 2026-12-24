@@ -3,8 +3,8 @@
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Press+Start+2P&family=Unbounded:wght@500;700&display=swap">
-<link rel="stylesheet" href="{{ "style.css" | relURL }}"></head><body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Figtree:wght@400;500;700&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="{{ "style.css" | relURL }}"><link rel="stylesheet" href="{{ "side-a.css" | relURL }}"></head><body>
 {{ if $flips }}<script>{const d=document.documentElement;d.classList.add('js');if(/^#(side-b|raves|opinions|gear|mixes|cars|personal)$/.test(location.hash))d.dataset.side='b'}</script>{{ end }}
 {{ $h := cond .IsHome "" ("index.html" | relURL) }}{{ $sw := cond $flips "" $h }}<header class="top"><div class="sw" role="group" aria-label="Side of the record"><a href="{{ $sw }}#side-a"{{ if and (not $flips) (eq $side "a") }} aria-current="true"{{ end }}><b>Side A</b> Professional</a><a href="{{ $sw }}#side-b"{{ if eq $side "b" }} aria-current="true"{{ end }}><b>Side B</b> Personal</a></div>
-<nav aria-label="Sections">{{ range slice (slice "a" "skills" "Skills") (slice "a" "thoughts" "Thoughts") (slice "a" "work" "Work") (slice "a" "open-source" "Open source") (slice "b" "raves" "Raves") (slice "b" "opinions" "Opinions") (slice "b" "gear" "Gear") (slice "b" "mixes" "Mixes") (slice "b" "cars" "Cars") }}<a class="s{{ index . 0 }}" href="{{ $h }}#{{ index . 1 }}">{{ index . 2 }}</a>{{ end }}<a href="#contact">Contact</a></nav></header>
+<nav aria-label="Sections">{{ range slice (slice "a" "work" "Work") (slice "a" "skills" "Skills") (slice "a" "open-source" "Open source") (slice "a" "thoughts" "Thoughts") (slice "b" "raves" "Raves") (slice "b" "opinions" "Opinions") (slice "b" "gear" "Gear") (slice "b" "mixes" "Mixes") (slice "b" "cars" "Cars") }}<a class="s{{ index . 0 }}" href="{{ $h }}#{{ index . 1 }}">{{ index . 2 }}</a>{{ end }}<a href="#contact">Contact</a></nav></header>
