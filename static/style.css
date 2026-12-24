@@ -103,3 +103,5 @@ h1+.think{margin-top:clamp(24px,3vw,40px)}
 
 .post pre{background:#1a1030!important}.post pre span[style*="#75715e"]{color:#c9bfe6!important}
 .turn.face{padding-top:clamp(28px,4vw,48px)}.turn.face img{display:block;width:min(230px,56vw);height:auto;margin:0 auto -2px;image-rendering:auto;transition:rotate .3s;transform-origin:50% 100%}.turn.face img:hover{rotate:-5deg}@media(prefers-reduced-motion:reduce){.turn.face img{transition:none}}
+.me{display:flex;align-items:flex-end;gap:22px}.me img{width:clamp(96px,11vw,140px);height:auto;flex:none}.pics.even{grid-template-columns:1fr 1fr;margin-top:16px}.pics.even img{height:auto;aspect-ratio:2.1}@media(max-width:700px){.pics.even{grid-template-columns:minmax(0,1fr)}}
+.me img{border-radius:14px}
