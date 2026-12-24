@@ -72,7 +72,7 @@ footer{background:var(--bg)}
 [data-side=a]:not([data-home]) .sb,[data-side=b]:not([data-home]) .sa,.js[data-side=a] .sb,.js[data-side=b] .sa,.js[data-side=a] #side-b,.js[data-side=b] #side-a{display:none}
 .sw [aria-current=true],.js[data-side=a] .sw a:first-child,.js[data-side=b] .sw a:last-child{background:var(--btn);color:var(--btnon)}
 [data-side=b]:not([data-home]),.js[data-side=b]{--bg:#150a26;--on:#f6f0ff;--disp:"Press Start 2P";--r:0;--btn:#c8ff2e;--btnon:#150a26;--panel:light-dark(#fff,#1d1133);--pink:light-dark(#eee3ff,#2a1650);--lab:#ff3fc0;--now:#c4008f;--hot:light-dark(#c4008f,#ff8ad8)}
-.side{outline:0}.turning{overflow-x:clip}.turning body{pointer-events:none}
+.side{outline:0;scroll-margin-top:400px}.turning{overflow-x:clip}.turning body{pointer-events:none}
 .turn{background:#150a26 url(swirl.png) center/cover;text-align:center}
 .turn a{display:inline-block;padding:16px 28px;border-radius:var(--r);font:500 17px var(--disp),sans-serif;text-decoration:none;background:#150a26;color:#c8ff2e}.turn a:hover{text-decoration:underline}
 #side-a .turn{background:var(--pink);border-top:2px solid var(--line)}#side-a .turn a{background:var(--btn);color:var(--btnon)}
