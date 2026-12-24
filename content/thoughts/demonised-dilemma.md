@@ -2,7 +2,7 @@
 title: "My demonised dilemma"
 description: "I believe in individual freedom and in equal rights for everyone. Lately that seems to confuse people."
 date: 2026-12-24
-weight: 13
+weight: 14
 side: b
 ---
 
