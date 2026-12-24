@@ -105,3 +105,4 @@ h1+.think{margin-top:clamp(24px,3vw,40px)}
 .turn.face{padding-top:clamp(28px,4vw,48px)}.turn.face img{display:block;width:min(230px,56vw);height:auto;margin:0 auto -2px;image-rendering:auto;transition:rotate .3s;transform-origin:50% 100%}.turn.face img:hover{rotate:-5deg}@media(prefers-reduced-motion:reduce){.turn.face img{transition:none}}
 .me{display:flex;align-items:flex-end;gap:22px}.me img{width:clamp(96px,11vw,140px);height:auto;flex:none}.pics.even{grid-template-columns:1fr 1fr;margin-top:16px}.pics.even img{height:auto;aspect-ratio:2.1}@media(max-width:700px){.pics.even{grid-template-columns:minmax(0,1fr)}}
 .me img{border-radius:14px}
+.sa{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between;align-items:center}.sa>div{flex:1 1 320px}.sa>img{width:min(320px,100%);height:auto;border-radius:14px}
