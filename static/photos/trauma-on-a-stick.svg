@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 865" width="1290" height="865" font-family="Figtree,system-ui,-apple-system,'Segoe UI',Arial,sans-serif" font-size="32" font-weight="600" fill="#f6f0ff">
+<rect width="1290" height="865" fill="#1a1030"/>
+<g fill="#ff3fc0"><path id="h" d="M197 294c-26-18-24-36-12-38 7-1 11 4 12 9 1-5 5-10 12-9 12 2 14 20-12 38z"/><path d="M150 344c-18-13-17-26-8-27 5-1 7 3 8 6 1-3 3-7 8-6 9 1 10 14-8 27z"/><path d="M362 330c-18-13-17-26-8-27 5-1 7 3 8 6 1-3 3-7 8-6 9 1 10 14-8 27z"/></g>
+<g fill="none" stroke="#f6f0ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="284" cy="359" r="40"/><path d="M263 355q8-8 15 0M289 355q8-8 15 0M266 376q18 18 36 0"/>
+<path d="M285 400l6 47 15 130-65 152M306 577l54 152M197 522l94-75 134 46"/></g>
+<path d="M441 268v200" stroke="#c9bfe6" stroke-width="2" stroke-dasharray="7 7"/>
+<g fill="none" stroke="#f6f0ff" stroke-width="3"><rect x="523" y="403" width="653" height="283" rx="8"/><rect x="588" y="359" width="153" height="44" rx="6"/><rect x="958" y="359" width="153" height="44" rx="6"/></g>
+<rect x="472" y="485" width="22" height="14" fill="#c9bfe6"/><rect x="425" y="478" width="49" height="28" rx="4" fill="#7a1fff" stroke="#b88cff" stroke-width="2"/>
+<rect x="492" y="468" width="35" height="52" fill="#8f86a8" stroke="#f6f0ff" stroke-width="2"/>
+<path d="M488 460l45 68M533 460l-45 68" stroke="#c8ff2e" stroke-width="11" opacity=".9"/>
+<g stroke="#fff" stroke-width="3"><ellipse cx="910" cy="267" rx="97" ry="85" fill="#e4dff0"/><circle cx="850" cy="107" r="19" fill="#e4dff0"/><circle cx="971" cy="107" r="19" fill="#e4dff0"/><ellipse cx="910" cy="164" rx="89" ry="64" fill="#e4dff0"/><ellipse cx="910" cy="203" rx="75" ry="39" fill="#cfc4e6"/></g>
+<g fill="#1a1030"><circle cx="875" cy="146" r="11"/><circle cx="945" cy="146" r="11"/></g>
+<path d="M888 194h14M918 194h14M884 219q26 9 52 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M827 273l-75 91M994 273l52 91" stroke="#f6f0ff" stroke-width="15" stroke-linecap="round"/>
+<path d="M806 90q104-60 208 0" fill="none" stroke="#c8ff2e" stroke-width="7"/><rect x="793" y="80" width="22" height="36" rx="5" fill="#c8ff2e"/><rect x="1006" y="80" width="22" height="36" rx="5" fill="#c8ff2e"/>
+<text x="1088" y="228" fill="#ff3fc0">♪</text>
+<g text-anchor="middle"><text x="420" y="254">trauma on a stick</text><text x="704" y="457">silence</text><text x="293" y="799">JINGMAXXXING DJ</text><text x="951" y="762">Rogelio: unbothered</text></g>
+<text x="546" y="620" font-size="27" font-weight="400" fill="#c9bfe6">dead hub, taped on</text>
+</svg>
