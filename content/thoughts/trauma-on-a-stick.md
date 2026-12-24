@@ -12,6 +12,8 @@ I say it with love, but I do think we prepare too much of what we're going to pl
 
 Knowing your tracks well is worth every hour, because it lets you change your mind quickly. Deciding the order in advance takes that away again.
 
+![A small campfire ringed with stones in a dark forest, with coloured lights on the ground around it](../photos/campfire.jpg)
+
 So look up now and then. If people are drifting off, going harder because the plan says so won't bring them back. If they're tired, let them breathe for a while. Someone has to play the quiet parts of a night, even if nobody films them.
 
 I love long studio sessions with friends taking turns for the same reason. You can't plan what the other person is about to do. Some of it goes wrong, and those are often the sets I enjoy most.

@@ -4,8 +4,8 @@
 <div class="side" id="side-a">
 <header class="band hero"><div class="in">
 <div><h1>Mirel Isaj</h1>
-<p>I help companies run distributed systems and AI agents in production. I have seven years in platform engineering behind me, so I can read the logs as well as run the meeting.</p>
-<p>Customer Success Architect at <a href="https://www.diagrid.io">Diagrid</a>, and Dapr contributor, based in Spain. Outside work I run raves and DJ.</p>
+<p>I'm a Customer Success Architect at <a href="https://www.diagrid.io">Diagrid</a>. I help engineering teams design, run and troubleshoot workflows and AI agents built on Dapr, an open source project I also contribute to.</p>
+<p>I've worked in platform engineering for seven years, mostly as a site reliability and platform engineer. I'm from Albania, spent years in the UK and now live in Spain.</p>
 <div class="btns"><a href="#thoughts">Read my thoughts</a><a href="#work">See my work</a><a href="#side-b">Flip to side B</a></div></div>
 <div class="deck"><svg id="deck" viewBox="0 0 720 640" role="group" aria-label="A record deck. Each track on the record is a job; the needle is on Diagrid."></svg></div>
 </div></header>
@@ -22,23 +22,24 @@
 <section class="band pink" id="open-source"><div class="in"><h2>Open source</h2><div class="oss">
 <div><div class="big">89</div><p>pull requests merged into the <a href="https://github.com/dapr">Dapr project</a> between 2025 and 2026.</p>{{ range site.Data.pulls }}<div class="bar"><div><span>{{ .name }}</span><span>{{ .count }}</span></div><i style="width:{{ mul (div (float .count) 35.0) 100 }}%"></i></div>{{ end }}</div>
 <ul class="pr">
-<li><a href="https://github.com/dapr/components-contrib/pull/4776">Stopped Redis pub/sub from blocking forever</a><br>Added a default read timeout, so a dead connection no longer hangs a consumer.</li>
+<li><a href="https://github.com/dapr/components-contrib/pull/4776">Stopped Redis pub/sub from blocking forever</a><br>Quiet subscriptions leaked a connection each time they restarted. They now use the three-second timeout the docs describe.</li>
 <li><a href="https://github.com/dapr/dapr/pull/9336">Fixed a metrics cardinality leak</a><br>Corrected how Dapr matches HTTP paths when it records metrics.</li>
 <li><a href="https://github.com/dapr/dapr/pull/10496">Added Workflow and Scheduler dashboards</a><br>Grafana dashboards for two parts of Dapr that were hard to see into.</li>
 <li><a href="https://github.com/dapr/components-contrib/pull/4330">Added OAuth support for Zeebe</a><br>Lets Dapr's Zeebe bindings connect to secured clusters.</li>
 <li><a href="https://github.com/diagrid-labs/diagrid-agent-factory">Diagrid Agent Factory</a><br>A demo I contribute to: agents turn GitHub issues into pull requests, and a person approves each one.</li>
 </ul></div>
-<div class="credit"><h3>Credit where it's due</h3><p>Most of my contributions came in the age of AI agents, which makes it much easier to turn up and be useful. The projects were already there because people in the community gave them years of blood, sweat and tears, many of them unpaid and long before any of these tools. I don't count myself among them. I'm grateful to them, and I try to send work that respects their time.</p></div></div></section>
+<div class="credit"><h3>Credit where it's due</h3><p>Most of my contributions came in the age of AI agents, which makes contributing much easier. Dapr exists because people in the community put years of blood, sweat and tears into it before any of these tools were around. I don't count myself among them, and I'm grateful for what they built.</p></div></div></section>
 <div class="band turn"><a href="#side-b">Flip to side B: personal</a></div>
 </div>
 <div class="side" id="side-b">
 <section class="band night" id="raves"><div class="in"><div class="flip"><div><h2>Side B</h2>
-<p>This is the side without a job title. I run raves and I DJ. I've put on big, medium and small ones over the years, and these days I like the small ones best: good company, in a forest or a studio. I do it to bring people together, and I'm always trying to do it a bit better and look after the people who turn up.</p>
+<p>I run raves and I DJ. I've put on big, medium and small ones over the years, and these days I like the small ones best, in a forest or a studio with good company. I do it to bring people together, and I try to look after whoever turns up.</p>
 <p>I co-founded the collective La Freidora, where we launched radio sessions and studio sessions alongside the raves. After that I made the HotPotatoKru collective, and I've done free parties and community gatherings too.</p>
 <p>I play drum and bass, jungle, dark psy and tribal techno, and the odd ambient set.</p>
 <div class="btns"><a href="#mixes">Hear my mixes</a><a href="#side-a">Flip to side A</a></div></div>
 <div class="deck"><svg id="deckb" viewBox="0 0 720 640" role="group" aria-label="The same record deck, side B. Each track on the record is a DJ mix."></svg><img class="stick" src="{{ "photos/wagon-8bit.png" | relURL }}" alt="Pixel art sticker of a Space Wagon with pink cat whiskers" width="112" height="119"></div></div>
 <div class="pics"><img src="{{ "photos/forest.jpg" | relURL }}" alt="A forest at night with a campfire, and trees lit purple, red and green" width="1026" height="708" loading="lazy"><img src="{{ "photos/quarry.jpg" | relURL }}" alt="People dancing under a tarp roof lit purple and green, with the decks at the far end" width="577" height="574" loading="lazy"></div>
+<div class="shots">{{ range site.Data.shots }}<figure><img src="{{ printf "photos/%s.jpg" .img | relURL }}" alt="{{ .alt }}" width="{{ .w }}" height="{{ .h }}" loading="lazy"><figcaption>{{ .text }}</figcaption></figure>{{ end }}</div>
 <h3 class="sub">The story so far</h3><ol class="island">{{ range site.Data.island }}
 <li><b>{{ .when }}</b><div><h4>{{ .title }}</h4><p>{{ .text }}</p></div></li>{{ end }}
 </ol>
@@ -56,14 +57,13 @@
 <div id="mixes"><h3 class="sub">Mixes</h3><div class="mixes">{{ range site.Data.mixes }}
 <div class="mix" id="{{ .id }}" data-short="{{ .short | default .title }}"><a href="https://soundcloud.com/mirelpotatokru/{{ .url }}" data-track="{{ .track }}" data-title="{{ .title }}"><img src="{{ printf "mixes/%s.jpg" .id | relURL }}" alt="" width="500" height="500" loading="lazy"><span>Play</span></a><h4>{{ .title }}</h4><p>{{ .genre }}</p><p>{{ .mins }} minutes, {{ .year }}</p></div>{{ end }}
 </div></div></div></section>
-<section class="band white" id="cars"><div class="in"><h2>Cars that carried it all</h2><div class="three cars">
+<section class="band white" id="cars"><div class="in"><h2>Cars that carried it all</h2><div class="pics"><img src="{{ "photos/car-lights.jpg" | relURL }}" alt="A car parked on sand at night with its doors open and strings of coloured lights inside" width="1000" height="750" loading="lazy"><img src="{{ "photos/wagon-side.jpg" | relURL }}" alt="The Space Wagon with pink graffiti along its side and wooden boards strapped to the roof" width="1092" height="960" loading="lazy"></div><div class="three cars">
 <div><img src="{{ "photos/merc.jpg" | relURL }}" alt="A grey Mercedes estate at night with pallets and tarps strapped to the roof" width="1028" height="686" loading="lazy"><h3>Mercedes E350 estate, 2014</h3><p>A powerful rave machine that could carry everything. It did loads of events at Blackford Quarry in Edinburgh, sometimes with the pallets and tarps strapped to the roof. When I moved to Spain my parents bought it from me, so it's still very much the family car.</p></div>
-<div><img src="{{ "photos/spacewagon.jpg" | relURL }}" alt="A sticker of the Space Wagon with pink cat whiskers, a nose and eyelids drawn on the front, and Space Wagon scrawled underneath" width="900" height="900" loading="lazy"><h3>Mitsubishi Space Wagon, 1998</h3><p>My island car, also known as the Miaow Wagon after someone gave it whiskers. It was covered in graffiti and a bit of a cultural icon by the end. It carried the gear and took the ferry to the mainland. Then in 2026 a coolant leak finished it, and the engine went up in flames.</p></div>
-<div><img src="{{ "photos/terrano.jpg" | relURL }}" alt="A dark grey Nissan Terrano with its door open, parked on grass under a rocky hillside" width="932" height="932" loading="lazy"><h3>Nissan Terrano, 1991</h3><p>A three-litre V6 4x4, officially registered as a historic vehicle in 2026. It's had new filters, oil and belts. Door seals, the timing belt, the radiator and some rust are next.</p></div>
+<div><img src="{{ "photos/spacewagon.jpg" | relURL }}" alt="A sticker of the Space Wagon with pink cat whiskers, a nose and eyelids drawn on the front, and Space Wagon scrawled underneath" width="900" height="900" loading="lazy"><h3>Mitsubishi Space Wagon, 1998</h3><p>This one started my fascination with Japanese cars. It was so cleverly designed: a minivan where the seats fold down into practically a king-size bed. You don't get that these days. On the island it became the Miaow Wagon after someone gave it whiskers, and it was covered in graffiti and a bit of a cultural icon by the end. In 2026 a coolant leak finished it and the engine went up in flames.</p></div>
+<div><img src="{{ "photos/terrano.jpg" | relURL }}" alt="A dark grey Nissan Terrano with its door open, parked on grass under a rocky hillside" width="932" height="932" loading="lazy"><h3>Nissan Terrano, 1991</h3><p>Called the Punisher, because it had Punisher keyrings on it when I got it. It's a three-litre V6, officially registered as a historic vehicle in 2026, with 380,000 km on the clock. I want to make it last forever.</p></div>
 </div></div></section>
 <section class="band pink" id="off-the-clock"><div class="in"><h2>Also</h2><div class="think">
-<div><h3>Quiet PCs</h3><p>I build fast machines that make as little noise as possible. It started at university, trying to sleep next to overnight CFD simulations on a watercooled i5 with a GTX 970.</p><p>I swapped in Corsair's quiet AF120 and SP120 fans, then a big Noctua NH-U14S air cooler. The Noctua was so good that I bought a new bracket and moved it to the next build, with a Ryzen 9 3900 and an RTX 2070 Super.</p></div>
-<div><h3>Modern history</h3><p>I'm always happy to talk about it.</p></div>
+<div><h3>Quiet PCs</h3><p>I like building fast computers that you can barely hear. It started at university, when I had to sleep in the same room as one that was running simulations all night. I got a bit obsessed with quiet fans after that, and one cooler was so good that I moved it from one computer to the next.</p></div>
 </div></div></section>
 <div class="band turn"><a href="#side-a">Flip to side A: professional</a></div>
 </div>

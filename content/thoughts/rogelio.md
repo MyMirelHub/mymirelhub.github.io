@@ -18,6 +18,10 @@ I'd rather my name was brandless. If you had a good night, you don't need to kno
 
 ![Rogelio being held up beside a flight case](../photos/rogelio-case.jpg)
 
-Rogelio is good at this. He doesn't argue about set times and he has never asked for his name to be bigger on the flyer. He also travels well. If he does more of my sets from now on, that's fine by me.
+Rogelio is good at this. He doesn't argue about set times and he has never asked for his name to be bigger on the flyer. He also travels well, and he's easy to feed.
+
+![Rogelio leaning over a tub of chocolate ice cream](../photos/rogelio-ice-cream.jpg)
+
+If he does more of my sets from now on, that's fine by me.
 
 ![Rogelio on a hillside, with a jagged mountain ridge behind him](../photos/rogelio-out.jpg)

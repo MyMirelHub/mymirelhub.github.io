@@ -1,23 +1,24 @@
 ---
 title: "Your AI writes too much"
-description: "The most common edit I make to anything an AI writes is to delete half of it. The reader's time is the scarce part now."
+description: "The edit I make most often to anything an AI writes is deleting half of it. Here's what goes and what stays."
 date: 2026-12-24
 weight: 2
 ---
 
 I use AI every day, for code, docs, replies and issues. The instruction I repeat most is some version of "make it shorter".
 
-Left alone, it over-answers. Ask two questions and you get background nobody wanted, three caveats and a summary of what it just said. It reaches for drama when plain words would do. An issue that should be one sentence turns into an essay.
+If you leave it alone, it over-answers. You ask two questions and get some background, three caveats, the answers, and then a summary of the answers. An issue that should be a sentence or two turns into an essay with headings.
 
-Writing used to cost the writer something, and that kept it short. Now it costs nothing to produce and the reader pays instead.
+Here's a real example of how little you often need. I found that a page in the Dapr docs had two default values the wrong way round. All a maintainer needs to know is this:
 
-## What I cut
+> The defaults for `redeliverInterval` and `processingTimeout` are swapped on this page. The code uses 15 seconds and 60 seconds.
 
-- Anything the person didn't ask about.
-- The story of how the answer was found. They want the answer.
-- The same thing said in the issue and again in the pull request.
-- Words nobody would say out loud. If I wouldn't say it on a call, it goes.
+They can check that in a minute. Give the same thing to an AI and ask for an issue, and you tend to get an overview, an impact section, steps to reproduce, a proposed solution and some acceptance criteria. All of it can be correct, and somebody still has to read it to find the one line that matters.
 
-Short isn't the goal by itself. An engineer should be able to read it once and know what to do. I still want the table if the table makes it clearer.
+Before AI, a long message at least told you somebody had spent time on it. Now it takes seconds to write and still takes ten minutes to read, and the person reading is often a maintainer or a colleague with twenty more of them waiting.
 
-The point of using AI to write is to think about what matters, then say only that.
+So I cut. The first thing to go is anything the person didn't ask about. Then the story of how I got there, because they mostly want to know what I found. If the issue already explains the problem, the pull request doesn't need to explain it again. And if there's a word in there I'd never say on a call, I change it.
+
+I do keep detail when somebody needs it. A bug that only shows up with certain settings needs those settings written down, and if a table is clearer than a paragraph, I use the table. I want an engineer to be able to read it once and get on with it.
+
+The odd thing is that cutting takes longer than generating. I have to decide what I'm trying to say, which is the bit I was hoping to skip.
