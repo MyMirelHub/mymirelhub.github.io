@@ -1,21 +1,21 @@
 ---
 title: "My demonised dilemma"
-description: "I believe in individual freedom and in equal rights for everyone. Lately that seems to confuse people."
+description: "I want a small government and equal rights for everyone. Whichever one I mention first, somebody gets annoyed."
 date: 2026-12-24
 weight: 14
 side: b
 ---
 
-I've never been a fan of extremes. I see them as a symptom of the times, and of the social struggles we're living through.
+I sometimes get demonised no matter where my thoughts go. Half of what I believe annoys one side, and the other half annoys the other.
 
-I'm probably a bit of an outlier in how I see the world. I'm pretty much an extreme individualist, which I know is a funny thing to say straight after that. In that sense I'm a libertarian. I believe strongly in individual liberty, freedom of movement, [freedom to migrate](freedom-to-move.html) and freedom to go looking for opportunities.
+I've never been a fan of political extremes. I'm probably a bit of an outlier in how I see the world, though. I'm pretty much an extreme individualist, which I know is a funny thing to say straight after that.
 
-That's where the dilemma starts. Say "libertarian" now and some people hear "conservative". Others think of whatever has taken over libertarian Reddit, which looks a lot more like fascism to me than freedom.
+In that sense I'm a libertarian. I believe strongly in individual liberty, freedom of movement, [freedom to migrate](freedom-to-move.html) and freedom to go looking for opportunities. I also want limits on how much a government can tax me, dictate to me and govern what I do. My ideal is a minimalist government, somewhere a bit above absolute anarchy. Some of the countries people used to call "second world", if we're still allowed to call them that, feel closer to it today than the richer ones do.
 
-I'm also extremely socially liberal. I support equal rights for everyone, regardless of colour, orientation or identity. To me it's the same belief. If I want to be left alone to live my life, so should you.
+That's where the dilemma starts. Say "libertarian" now and some people hear "conservative". Others think you're a reference to a subreddit, and whatever has taken over libertarian Reddit looks a lot more like fascism to me than freedom.
 
-Take trans people. They get a disproportionate amount of attention at the moment. Many of us have never knowingly met a trans person, yet everybody has an opinion on how they should live, or on which bathroom they use, as if that changed anyone else's quality of life.
+Then I say the other half. I'm extremely socially liberal, and I support equal rights for everyone, regardless of colour, orientation or identity. To me it's the same belief. If I want to be left alone to live my life, so should you.
 
-I'd rather we looked at what makes people poorer and what makes their lives harder. Picking on a marginalised group is a distraction, and it's one that suits populists very well.
+Trans people are a good example. They get a disproportionate amount of attention at the moment. Many of us have never knowingly met a trans person, yet everybody has an opinion on how they should live, or on which bathroom they use, as if that changed anyone else's quality of life. I'd rather we looked at what makes people poorer and what makes their lives harder.
 
-For the record, I'm not educated on trans issues or LGBTQ+ rights. The people who are should be the ones shaping opinion and policy. What I can do is listen, and not add to the pile.
+For the record, I'm not educated on trans issues or LGBTQ+ rights. The people who are should be the ones shaping opinion and policy. I just want peace and happiness for all. Some people have a tough time, or get persecuted by their family, their culture or their religion, because of who they are and how they choose to live. I feel that as a society we should give them a break.
