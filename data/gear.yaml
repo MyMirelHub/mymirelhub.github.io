@@ -1,6 +1,6 @@
 - {img: playing, w: 1200, h: 900, text: "Me at the decks", alt: "Mirel in a woolly hat and body warmer, playing on a mixer between a player and a turntable, seen through a window in black and white"}
-- {img: session-blue, w: 540, h: 475, text: "A long night in the studio", alt: "Hands on a row of players and a mixer in a studio lit bright blue"}
+- {img: studio-hat, w: 516, h: 387, text: "Studio session, two of us on the decks", alt: "Mirel in an orange woolly hat at a long row of players and a mixer, with a friend behind whose face is covered by a pixel smiley"}
+- {img: studio, w: 795, h: 600, text: "The studio on a quiet night", alt: "A wooden studio lit red and purple, with a projection on the wall and a neon hexagon beside it"}
 - {img: gear-drum, w: 1000, h: 750, text: "RD-9 drum machine", alt: "A hand on a white RD-9 drum machine with its buttons lit red and green, next to a small mixer with stickers on it"}
 - {img: gear-booth, w: 1000, h: 750, text: "Ready to play", alt: "A Denon player lit blue and green, between two mixers on a white shelf"}
 - {img: gear-vinyl, w: 1000, h: 750, text: "Vinyl with a purple dog on it", alt: "A record with a cartoon purple dog on its label, playing on a silver turntable"}
-- {img: gear-player, w: 1000, h: 750, text: "One of the Denons in red light", alt: "A Denon player seen from above in red light, with a waveform on its screen"}
