@@ -90,9 +90,10 @@ h1+.think{margin-top:clamp(24px,3vw,40px)}
 :is(#side-b,.js[data-side=b],[data-side=b]:not([data-home])) :is(h1,h2){font-size:clamp(19px,2.6vw,30px)}
 :is(#side-b,.js[data-side=b],[data-side=b]:not([data-home])) :is(h3,h4){font-size:14px}
 #side-b#side-b #raves h2:first-child,#side-b #raves .flip h2{font-size:clamp(32px,4.4vw,52px)}
-#side-b .btns a,#side-b .turn a,#side-b .mix a span{font-family:var(--disp),sans-serif;box-shadow:5px 5px 0 #ff3fc0}
-#side-b .btns a,#side-b .mix a span{font-size:12px;font-weight:400;line-height:1.6}#side-b .btns a{background:#150a26}#side-b .btns a:first-child{background:var(--btn)}#side-b .turn a{font-size:14px;font-weight:400;line-height:1.6}
-#side-b .btns a:active,#side-b .turn a:active{translate:5px 5px;box-shadow:none}
+.sb .btns a,#side-b .btns a,#side-b .turn a,#side-b .mix a span{font-family:var(--disp),sans-serif;box-shadow:5px 5px 0 #ff3fc0}
+.sb .btns a,#side-b .btns a,#side-b .mix a span{font-size:12px;font-weight:400;line-height:1.6}.sb .btns a,#side-b .btns a{background:#150a26}.sb .btns a:first-child,#side-b .btns a:first-child{background:var(--btn)}#side-b .turn a{font-size:14px;font-weight:400;line-height:1.6}
+.sb .btns a:active,#side-b .btns a:active,#side-b .turn a:active{translate:5px 5px;box-shadow:none}
 #raves .flip>div:first-child{box-shadow:10px 10px 0 #ff3fc0}
 #side-b .pics img,#side-b .cars img,#side-b .hippo img,#side-b .mix img{border:4px solid #150a26;box-shadow:0 0 0 4px #7a1fff}
 #deckb{shape-rendering:crispEdges}#deckb .trk text{font-size:11px;font-weight:400}#deckb .lbl text{font-size:13px;font-weight:400}
+#contact .sa+.sb{margin-top:48px}.js #contact .sb,[data-side=b] #contact .sb{margin-top:0}
