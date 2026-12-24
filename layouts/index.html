@@ -44,6 +44,9 @@
 <h3 class="sub">The story so far</h3><ol class="island">{{ range site.Data.island }}
 <li><b>{{ .when }}</b><div><h4>{{ .title }}</h4><p>{{ .text }}</p></div></li>{{ end }}
 </ol>
+<h3 class="sub">What people told us afterwards</h3>
+<p>These are thank-you messages the crew got after La Freidora nights, in my words and without names.</p>
+<ul class="thx">{{ range site.Data.thanks }}<li>{{ . }}</li>{{ end }}</ul>
 <div class="hippo"><img src="{{ "photos/rogelio.jpg" | relURL }}" alt="Rogelio, a toy hippo, playing on the decks" width="900" height="900" loading="lazy"><div><h3>Meet Rogelio</h3><p>Rogelio is a toy hippo and our newest resident. I hate DJs. I'm joking, I am one, but a lot of it is ego, while the blood, sweat and tears go into organising the night. I'd rather my own name was brandless, so I took myself out of my last studio session and put him in.</p><p><a href="{{ "thoughts/rogelio.html" | relURL }}">Why a hippo has my slot</a></p></div></div>
 </div></section>
 <section class="band pink" id="opinions"><div class="in"><h2>What I think over here</h2><div class="think">{{ range first 6 $mine }}
