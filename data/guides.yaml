@@ -1,0 +1,15 @@
+- title: "Observability"
+  links:
+    - {name: "Dapr observability on Kubernetes", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/7103217035-dapr-observability-on-kubernetes"}
+    - {name: "Starter alerts for the Dapr control plane", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/6806670297-starter-alerts-for-the-dapr-control-plane"}
+    - {name: "Dapr traces into Dynatrace with OpenTelemetry", url: "https://docs.dapr.io/operations/observability/tracing/otel-collector/open-telemetry-collector-dynatrace/"}
+    - {name: "Dapr telemetry into Elastic", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/9039875346-dapr-telemetry-into-elastic"}
+- title: "Kubernetes and networking"
+  links:
+    - {name: "Dapr with Istio in ambient mode", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/5302775194-how-to-run-dapr-with-istio-in-ambient-mode"}
+    - {name: "Dapr with Istio in sidecar mode", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/2642955219-how-to-run-dapr-with-istio-in-sidecar-mode"}
+    - {name: "Dapr on Red Hat OpenShift", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/3787414483-running-dapr-on-red-hat-openshift-ocp"}
+- title: "Workflows and security"
+  links:
+    - {name: "Update a running workflow with new input", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/8363917245-update-a-running-dapr-workflow-with-new-input"}
+    - {name: "OIDC sign-in for Valkey and Redis", url: "https://diagrid-knowledge-base.help.usepylon.com/articles/7256301718-oidc-private-key-jwt-authentication-for-valkey-redis"}

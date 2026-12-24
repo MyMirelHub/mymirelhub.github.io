@@ -109,3 +109,4 @@ h1+.think{margin-top:clamp(24px,3vw,40px)}
 .sb>img{width:min(440px,100%);height:auto;border:4px solid #150a26;box-shadow:0 0 0 4px #7a1fff}
 
 .thx{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:20px}.thx li{background:#c8ff2e;color:#150a26;font-weight:500;padding:14px 18px;max-width:34ch;box-shadow:5px 5px 0 #ff3fc0}.thx li:nth-child(even){background:#f6f0ff;box-shadow:5px 5px 0 #7a1fff}
+.guides{list-style:none;margin:14px 0 0;padding:0}.guides li{padding:10px 0;border-top:2px solid var(--line)}

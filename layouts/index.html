@@ -2,33 +2,37 @@
 {{ $t := where site.RegularPages "Section" "thoughts" }}{{ $mine := where $t "Params.side" "b" }}{{ $work := where $t "Params.side" "ne" "b" }}
 <main>
 <div class="side" id="side-a">
-<header class="hero sleeve"><div class="in">
-<h1>Mirel Isaj</h1>
-<div class="front"><div class="intro"><img src="{{ "photos/portrait.jpg" | relURL }}" alt="Black and white portrait of Mirel" width="480" height="480">
+<header class="band hero"><div class="in">
+<div><div class="me"><img src="{{ "photos/portrait.jpg" | relURL }}" alt="Black and white portrait of Mirel" width="480" height="480"><h1>Mirel Isaj</h1></div>
 <p>I'm a Customer Success Architect at <a href="https://www.diagrid.io">Diagrid</a>. I help engineering teams design, run and troubleshoot workflows and AI agents built on Dapr, an open source project I also contribute to.</p>
 <p>I've worked in platform engineering for seven years, mostly as a site reliability and platform engineer. I'm from Albania, spent years in the UK and now live in Spain.</p>
-<div class="btns"><a href="#work">See my work</a><a href="#thoughts">Read my thoughts</a></div></div>
-<div class="deck"><svg id="deck" viewBox="0 0 720 640" role="group" aria-label="A record deck. Each track on the record is a job; the needle is on Diagrid."></svg></div></div>
+<div class="btns"><a href="#thoughts">Read my thoughts</a><a href="#work">See my work</a><a href="#side-b">Flip to side B</a></div></div>
+<div class="deck"><svg id="deck" viewBox="0 0 720 640" role="group" aria-label="A record deck. Each track on the record is a job; the needle is on Diagrid."></svg></div>
 </div></header>
-<section class="band white" id="work"><div class="in notes"><h2>Where I've worked</h2><div id="jobs">{{ range site.Data.jobs }}
-<div class="track" id="{{ .id }}"><h3>{{ .company }}</h3><p class="when">{{ .role }}, {{ .dates }}</p><ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
+<section class="band white" id="skills"><div class="in"><h2>What I'm good at</h2><div class="three">{{ range site.Data.skills }}
+<div><h3>{{ .title }}</h3><p>{{ .text }}</p><p class="k">{{ .tools }}</p></div>{{ end }}
 </div></div></section>
-<section class="band pink" id="skills"><div class="in notes"><h2>What I'm good at</h2><dl>{{ range site.Data.skills }}
-<div><dt>{{ .title }}</dt><dd>{{ .text }}</dd><dd class="k">{{ .tools }}</dd></div>{{ end }}
-</dl></div></section>
-<section class="band white" id="open-source"><div class="in notes"><h2>Open source</h2><div>
-<p class="lead">I've had 89 pull requests merged into the <a href="https://github.com/dapr">Dapr project</a> since 2025: {{ range $i, $p := first 3 site.Data.pulls }}{{ if $i }}, {{ end }}{{ $p.count }} in {{ lower $p.name }}{{ end }} and a few elsewhere. These are some of them.</p>
+<section class="band pink" id="thoughts"><div class="in"><h2>What I think</h2><div class="think">{{ range first 4 $work }}
+<article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}
+</div>
+<p class="more"><a href="{{ "thoughts.html" | relURL }}">All my thoughts</a></p></div></section>
+<section class="band white" id="work"><div class="in"><h2>Where I've worked</h2><div id="jobs">{{ range site.Data.jobs }}
+<div class="job" id="{{ .id }}"><div><h3>{{ .company }}</h3><span>{{ .role }}</span><span>{{ .dates }}</span></div><ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
+</div></div></section>
+<section class="band pink" id="open-source"><div class="in"><h2>Open source</h2><div class="oss">
+<div><div class="big">89</div><p>pull requests merged into the <a href="https://github.com/dapr">Dapr project</a> between 2025 and 2026.</p>{{ range site.Data.pulls }}<div class="bar"><div><span>{{ .name }}</span><span>{{ .count }}</span></div><i style="width:{{ mul (div (float .count) 35.0) 100 }}%"></i></div>{{ end }}</div>
 <ul class="pr">
 <li><a href="https://github.com/dapr/components-contrib/pull/4776">Stopped Redis pub/sub from blocking forever</a><br>Quiet subscriptions leaked a connection each time they restarted. They now use the three-second timeout the docs describe.</li>
 <li><a href="https://github.com/dapr/dapr/pull/9336">Fixed a metrics cardinality leak</a><br>Corrected how Dapr matches HTTP paths when it records metrics.</li>
 <li><a href="https://github.com/dapr/dapr/pull/10496">Added Workflow and Scheduler dashboards</a><br>Grafana dashboards for two parts of Dapr that were hard to see into.</li>
+<li><a href="https://github.com/dapr/dapr/pull/10511">Closed a gap in message tracing</a><br>Messages that arrived without trace details used to vanish from the trace. Now each one starts a new trace.</li>
 <li><a href="https://github.com/dapr/components-contrib/pull/4330">Added OAuth support for Zeebe</a><br>Lets Dapr's Zeebe bindings connect to secured clusters.</li>
-</ul>
-<p>I also contribute to <a href="https://github.com/diagrid-labs/diagrid-agent-factory">Diagrid Agent Factory</a>, a demo where agents turn GitHub issues into pull requests and a person approves each one.</p>
-<h3 class="thanks">Credit where it's due</h3><p>Most of my contributions came in the age of AI agents, which makes contributing much easier. Dapr exists because people in the community put years of blood, sweat and tears into it before any of these tools were around. I don't count myself among them, and I'm grateful for what they built.</p></div></div></section>
-<section class="band pink" id="thoughts"><div class="in notes"><h2>What I think</h2><div>{{ range first 4 $work }}
-<article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}
-<p class="more"><a href="{{ "thoughts.html" | relURL }}">All my thoughts</a></p></div></div></section>
+<li><a href="https://github.com/diagrid-labs/diagrid-agent-factory">Diagrid Agent Factory</a><br>A demo I contribute to: agents turn GitHub issues into pull requests, and a person approves each one.</li>
+</ul></div>
+<div class="credit"><h3>Credit where it's due</h3><p>Most of my contributions came in the age of AI agents, which makes contributing much easier. Dapr exists because people in the community put years of blood, sweat and tears into it before any of these tools were around. I don't count myself among them, and I'm grateful for what they built.</p></div></div></section>
+<section class="band white" id="guides"><div class="in"><h2>Guides I've written</h2><div class="three">{{ range site.Data.guides }}
+<div><h3>{{ .title }}</h3><ul class="guides">{{ range .links }}<li><a href="{{ .url }}">{{ .name }}</a></li>{{ end }}</ul></div>{{ end }}
+</div></div></section>
 <div class="band turn"><a href="#side-b">Flip to side B: personal</a></div>
 </div>
 <div class="side" id="side-b">
