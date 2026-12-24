@@ -54,6 +54,9 @@
 <li><b>Two Reloop RP-7000 MK2 turntables.</b> For playing vinyl.</li>
 <li><b>Two Denon DJ SC5000M Prime players.</b> Motorised platters, bought second hand.</li>
 <li><b>Allen &amp; Heath Xone:43C mixer.</b> I record through it too, because it has USB built in. It gets used enough that I've just bought new channel faders for it.</li></ul>
+<h3 class="sub">Studio sessions</h3>
+<p>When I first came to the island I ran studio sessions with La Freidora, and I still love them. It's a few friends, a lot of cables and everyone taking turns.</p>
+<div class="shots">{{ range site.Data.gear }}<figure><img src="{{ printf "photos/%s.jpg" .img | relURL }}" alt="{{ .alt }}" width="{{ .w }}" height="{{ .h }}" loading="lazy"><figcaption>{{ .text }}</figcaption></figure>{{ end }}</div>
 <div id="mixes"><h3 class="sub">Mixes</h3><div class="mixes">{{ range site.Data.mixes }}
 <div class="mix" id="{{ .id }}" data-short="{{ .short | default .title }}"><a href="https://soundcloud.com/mirelpotatokru/{{ .url }}" data-track="{{ .track }}" data-title="{{ .title }}"><img src="{{ printf "mixes/%s.jpg" .id | relURL }}" alt="" width="500" height="500" loading="lazy"><span>Play</span></a><h4>{{ .title }}</h4><p>{{ .genre }}</p><p>{{ .mins }} minutes, {{ .year }}</p></div>{{ end }}
 </div></div></div></section>
@@ -62,10 +65,7 @@
 <div><img src="{{ "photos/spacewagon.jpg" | relURL }}" alt="A sticker of the Space Wagon with pink cat whiskers, a nose and eyelids drawn on the front, and Space Wagon scrawled underneath" width="900" height="900" loading="lazy"><h3>Mitsubishi Space Wagon, 1998</h3><p>This one started my fascination with Japanese cars. It was so cleverly designed: a minivan where the seats fold down into practically a king-size bed. You don't get that these days. On the island it became the Miaow Wagon after someone gave it whiskers, and it was covered in graffiti and a bit of a cultural icon by the end. In 2026 a coolant leak finished it and the engine went up in flames.</p></div>
 <div><img src="{{ "photos/terrano.jpg" | relURL }}" alt="A dark grey Nissan Terrano with its door open, parked on grass under a rocky hillside" width="932" height="932" loading="lazy"><h3>Nissan Terrano, 1991</h3><p>Called the Punisher, because it had Punisher keyrings on it when I got it. It's a three-litre V6, officially registered as a historic vehicle in 2026, with 380,000 km on the clock. I want to make it last forever.</p></div>
 </div></div></section>
-<section class="band pink" id="off-the-clock"><div class="in"><h2>Also</h2><div class="think">
-<div><h3>Quiet PCs</h3><p>I like building fast computers that you can barely hear. It started at university, when I had to sleep in the same room as one that was running simulations all night. I got a bit obsessed with quiet fans after that, and one cooler was so good that I moved it from one computer to the next.</p></div>
-</div></div></section>
-<div class="band turn"><a href="#side-a">Flip to side A: professional</a></div>
+<div class="band turn face"><img src="{{ "photos/headset-sticker.png" | relURL }}" alt="A meme sticker of someone in a headset looking down, deeply unimpressed" width="386" height="304" loading="lazy"><a href="#side-a">Flip to side A: professional</a></div>
 </div>
 </main>
 {{ end }}
