@@ -18,6 +18,10 @@ Free parties feel equal, and mostly they are. But someone always has the keys, t
 
 I've also thought a lot about helping. A crew of friends can offer warmth, a quiet corner and a phone call to someone qualified. It can't do somebody's recovery for them, and accepting that is hard when you care.
 
+Organising changes how you see all this. There were times when the work was more about managing messy people and big egos than enjoying the music, and that wears you down.
+
+I'm not here to preach. What people do with their own bodies is their choice. My fuel is dark chocolate and caffeine, and the music is just as good.
+
 The kindest places I've been were also clear about what wasn't okay. I used to think rules would spoil the freedom. Now I think they're part of why people feel safe enough to enjoy it.
 
 I still believe a good rave is one of the kindest places there is. People share water with strangers and look after someone they met an hour ago. There's more about them in [the people who find raves](people-who-find-raves.html).
