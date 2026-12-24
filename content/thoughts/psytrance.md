@@ -18,8 +18,10 @@ I can only say how I see the music. Psytrance is one genre, and it makes people 
 
 ![A forest at night with a campfire, and trees lit purple, red and green](../photos/forest.jpg)
 
-The same goes for who comes to my events. I'd rather have people I disagree with there than not. I already know what I think, and a party full of people who agree with me would be a bit boring.
+The same goes for who comes to my events. I'd rather have people I disagree with there than not. I don't want anyone to feel unwelcome because of the country they were born in.
+
+People should be free to speak up about war and violence, and we should all do more about it. If you'd rather skip a festival because of who's playing, that's your choice and I respect it. I just don't think you can tell what someone believes from the fact that they went.
 
 I've got my own mix of views, and [they annoy most sides](demonised-dilemma.html), so I'd struggle to fill a room if I only let in people who shared them. All I'd ask is that everyone treats each other well while they're there.
 
-Maybe someone comes along and sees something different. They dance next to a person they'd normally argue with online, they share some water, and they go home with a slightly different perspective. Maybe I'm the one who does. It won't fix the world, but I think it makes it a better place.
+Most of our arguments happen online now, inside our own bubbles. A dance floor is one of the few places left where you meet the person before you hear their opinions. Maybe someone comes along and sees something different. They dance next to a person they'd normally argue with online, they share some water, and they go home with a slightly different perspective. Maybe I'm the one who does. It won't fix the world, but I think it makes it a better place.
