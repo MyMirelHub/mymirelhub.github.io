@@ -8,7 +8,11 @@ side: b
 
 There's a big debate around psytrance and Zionism: who the music belongs to, what it stands for and who should be playing it. I'm not going to get too involved in it here. People feel strongly about it, and a few paragraphs from a DJ won't settle anything.
 
-If you want the background, Red Bull Music Academy has a good history of [how the music got from Goa to Israel](https://daily.redbullmusicacademy.com/2016/09/psytrance-israel-feature/) and why it got so big there.
+If you want to read up on it, these three come at it from different places. A link here isn't me taking a side.
+
+- [Psytrance and Israel](https://daily.redbullmusicacademy.com/2016/09/psytrance-israel-feature/), Red Bull Music Academy, 2016. How the music got from Goa to Israel and why it got so big there.
+- [Australian Doof Culture Has a Zionist Problem](https://jacobin.com/2025/03/australia-doofs-zionism-idf-palestine/), Jacobin, 2025. A critic of festivals and who they book. You need a subscription for all of it.
+- [Israeli trance community dances its way back from October 7](https://www.jpost.com/j-spot/article-793533), The Jerusalem Post, 2024. The Israeli trance community on grief and getting back to dancing.
 
 I can only say how I see the music. Psytrance is one genre, and it makes people dance and move. It's electronic music and beats at the end of the day. No creed can lay more claim to it than any other.
 
