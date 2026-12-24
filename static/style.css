@@ -109,3 +109,5 @@ h1+.think{margin-top:clamp(24px,3vw,40px)}
 .sb>img{width:min(440px,100%);height:auto;border:4px solid #150a26;box-shadow:0 0 0 4px #7a1fff}
 
 .thx{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:20px}.thx li{background:#c8ff2e;color:#150a26;font-weight:500;padding:14px 18px;max-width:34ch;box-shadow:5px 5px 0 #ff3fc0}.thx li:nth-child(even){background:#f6f0ff;box-shadow:5px 5px 0 #7a1fff}
+.island .shots{grid-template-columns:repeat(2,minmax(0,1fr));margin:20px 0 8px;padding:0 4px}@media(max-width:480px){.island .shots{grid-template-columns:minmax(0,1fr)}}.mix h4+p{font-weight:700}
+@media(min-width:701px){.pics.half{grid-template-columns:1fr 1fr}}

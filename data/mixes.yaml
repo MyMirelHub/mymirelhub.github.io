@@ -1,8 +1,8 @@
 # Newest first. "track" is the SoundCloud track number, used by the player.
-- {id: dark-psy, title: "Dark Psy 4 Twisted Frequencies", short: "Twisted Frequencies", genre: "Psytrance, 155+ BPM", year: 2026, mins: 58, track: 2425988601, url: dark-psy-4-twisted-frequencies}
-- {id: spiritual-dnb, title: "Spiritual DNB", genre: "Drum and bass", year: 2026, mins: 50, track: 2385312225, url: spiritual-dnb}
-- {id: darktek-psy, title: "DarkTek Psy", genre: "Dark and hi-tech psy, 170 to 210 BPM", year: 2025, mins: 75, track: 2225739632, url: darktek-psy}
-- {id: bass-and-drum, title: "Bass and Drum", genre: "Drums and breaks, 130 to 175 BPM", year: 2025, mins: 73, track: 2224255883, url: bass-and-drums}
-- {id: journey-to-recovery, title: "The Journey To Recovery", genre: "Ambient", year: 2025, mins: 68, track: 2135968323, url: the-journey-to-recovery-3}
-- {id: nightmare-fuel, title: "Nightmare Fuel", genre: "Neuro and hard drum and bass", year: 2025, mins: 63, track: 2100178668, url: nightmare-fuel}
-- {id: tribal-medley, title: "Tribal Medley", genre: "Tribal and atmospheric techno", year: 2023, mins: 62, track: 1562096434, url: tribal-medley}
+- {id: dark-psy, hook: "For a dark forest at twilight.", title: "Dark Psy 4 Twisted Frequencies", short: "Twisted Frequencies", genre: "Psytrance, 155+ BPM", year: 2026, mins: 58, track: 2425988601, url: dark-psy-4-twisted-frequencies}
+- {id: spiritual-dnb, hook: "Drum and bass for the soul.", title: "Spiritual DNB", genre: "Drum and bass", year: 2026, mins: 50, track: 2385312225, url: spiritual-dnb}
+- {id: darktek-psy, hook: "Dark, fast and still melodic.", title: "DarkTek Psy", genre: "Dark and hi-tech psy, 170 to 210 BPM", year: 2025, mins: 75, track: 2225739632, url: darktek-psy}
+- {id: bass-and-drum, hook: "Play it on a nice subwoofer.", title: "Bass and Drum", genre: "Drums and breaks, 130 to 175 BPM", year: 2025, mins: 73, track: 2224255883, url: bass-and-drums}
+- {id: journey-to-recovery, hook: "No rush. For the day after.", title: "The Journey To Recovery", genre: "Ambient", year: 2025, mins: 68, track: 2135968323, url: the-journey-to-recovery-3}
+- {id: nightmare-fuel, hook: "The aggressive one.", title: "Nightmare Fuel", genre: "Neuro and hard drum and bass", year: 2025, mins: 63, track: 2100178668, url: nightmare-fuel}
+- {id: tribal-medley, hook: "Back to roots, with lots of drums.", title: "Tribal Medley", genre: "Tribal and atmospheric techno", year: 2023, mins: 62, track: 1562096434, url: tribal-medley}
