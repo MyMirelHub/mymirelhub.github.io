@@ -2,7 +2,7 @@
 title: "Missing data isn't evidence"
 description: "A gap in a graph can mean an outage, or that somebody switched the thing off. I try to find out which before I write anything down."
 date: 2026-12-24
-weight: 11
+weight: 14
 ---
 
 There's a gap in the metrics for four days. The easy story is that something went down and nobody noticed. The boring story is that someone switched the environment off. The graph looks the same either way.

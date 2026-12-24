@@ -2,7 +2,7 @@
 title: "Customer engineering is platform work with other people's developers"
 description: "I spent years building platforms for developers in my own company. Now I help developers in other companies, and it's mostly the same job."
 date: 2026-12-24
-weight: 2
+weight: 1
 ---
 
 I spent about seven years in platform engineering and SRE, and my users were developers in the same company. If the platform was confusing, they found me on Slack and told me.
@@ -24,6 +24,8 @@ I've been on call too, so I know how it feels when production is down and the ve
 On a platform team I could walk over and look at the screen. Now I often can't see the system at all, so I build something similar on my side and try to break it in the same way. I've grown to like that part, it's detective work, and when it finally breaks the same way you know you've understood it.
 
 I also see more. In one company you learn how that company does things. Here I see many teams solve the same problem in different ways, and I can pass on what worked for one of them to the next.
+
+Then there's the commercial side. I'm there for the first demo, when nobody has signed anything, and I'm still there when they decide whether to renew. It keeps me honest, because whatever I promise in the first meeting is something I'll have to help them run.
 
 ## Why I love it
 

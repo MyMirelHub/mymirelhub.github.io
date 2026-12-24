@@ -2,7 +2,7 @@
 title: "Only ask a customer questions that could change your next step"
 description: "Asking for more logs feels like progress. Before I send a question, I check what I'd do with the answer."
 date: 2026-12-24
-weight: 10
+weight: 8
 ---
 
 When you're stuck on a support case, it's tempting to ask for things. Another log bundle, the version again, a config file. It feels like progress, and it buys you a day.

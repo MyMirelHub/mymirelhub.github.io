@@ -6,4 +6,4 @@ uglyURLs = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-description = "Mirel Isaj: customer success architect, platform engineer, Dapr contributor and DJ. Skills, thoughts and work history."
+description = "Mirel Isaj: customer engineer for AI agents and workflows, Dapr contributor and DJ. Skills, thoughts and work history."

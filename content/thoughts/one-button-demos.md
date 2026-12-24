@@ -2,7 +2,7 @@
 title: "A demo should break with one button"
 description: "Most demos about surviving failure ask the audience to take your word for it. I'd rather they saw it happen."
 date: 2026-12-24
-weight: 13
+weight: 5
 ---
 
 I've sat through plenty of demos about software surviving failure, and given a few. A lot of them go the same way. The presenter kills something in one terminal, sends a request in another, scrolls through some logs and then tells the room what they would have seen.
@@ -10,6 +10,8 @@ I've sat through plenty of demos about software surviving failure, and given a f
 If you were sitting at the back, you saw text moving. You're taking their word for it.
 
 The failure is the whole point of a demo like this, so I'd put the work into making it visible. Say an order is going through and the payment service dies halfway. I want the audience to see the order stop, see that it's waiting, see the service come back and see the order finish without anyone touching it. If they can't tell whether the retry happened, I haven't shown them a retry.
+
+One I've worked on has ten AI agents, each paying money into an account one dollar at a time, while you kill the servers they run on. With the recovery in place every account still ends on exactly $200. Next to it is the same thing without the recovery, and there some of the accounts just stop. You can see the difference from the back row, and nobody has to explain the logs.
 
 ## One command each
 

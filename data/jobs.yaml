@@ -4,10 +4,12 @@
   role: "Customer Success Architect"
   dates: "2025 to now, remote"
   points:
-    - "Technical advisor to enterprise teams running Dapr for durable workflows and AI agents."
-    - "Lead architecture reviews, onboarding and workshops on workflows, agents, observability and resilience."
-    - "Report production problems to engineering, and fix some of them in Dapr myself."
-    - "Built AI workflows that combine support, notes and meeting history into one view of account health."
+    - "Look after a portfolio of enterprise accounts running Dapr for durable workflows and AI agents, on both the technical and the commercial side."
+    - "Before the sale, lead discovery, demos and architecture workshops, and own the technical side of the deal."
+    - "After it, run onboarding, architecture reviews and health reviews, own renewals and retention, and bring growth opportunities to the account executives."
+    - "First in line for serious production incidents, coordinating the customer and engineering until they're solved."
+    - "Act as a technical product manager for customer needs, and fix some of the problems in Dapr myself."
+    - "Build demos for the sales team, and AI agents that help our own team with support tickets and account health."
 - id: pgs
   company: "PGS / TGS"
   role: "Platform Engineer"

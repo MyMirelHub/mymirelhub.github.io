@@ -2,12 +2,12 @@
 title: "Alerts worth waking somebody up for"
 description: "Two failures a minute can be nothing or a full outage. An alert has to know which before it rings anybody's phone."
 date: 2026-12-24
-weight: 6
+weight: 11
 ---
 
 The easiest alert to write is "tell me when there's an error", and it's also the one everybody has muted by the second week. Errors happen in healthy systems all the time. The network hiccups, something retries, it works the second time and nobody needed to know.
 
-I set up on-call from scratch in an earlier job, and more recently I wrote a set of [starter alerts](https://diagrid-knowledge-base.help.usepylon.com/articles/6806670297-starter-alerts-for-the-dapr-control-plane) for people running Dapr, so I've had a while to form opinions about this.
+I set up on-call from scratch in an earlier job, and more recently I wrote a set of starter alerts for people running Dapr, so I've had a while to form opinions about this.
 
 ## A number needs something to compare it to
 

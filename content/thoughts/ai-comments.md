@@ -2,7 +2,7 @@
 title: "AI writes too many comments"
 description: "Every model wants to explain every line. I delete most of it, and here is what I keep."
 date: 2026-12-24
-weight: 15
+weight: 16
 ---
 
 I don't know why every model is so obsessed with commenting functions. Ask for ten lines of code and you get the ten lines, plus eight more in English telling you what they do. This is the sort of thing I mean:

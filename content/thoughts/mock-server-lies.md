@@ -2,7 +2,7 @@
 title: "Your mock server is lying to you"
 description: "I spent hours thinking some code was fine because the pretend server I was testing against said yes to everything."
 date: 2026-12-24
-weight: 3
+weight: 9
 ---
 
 I once spent hours thinking some code was fine because the test server kept saying yes.

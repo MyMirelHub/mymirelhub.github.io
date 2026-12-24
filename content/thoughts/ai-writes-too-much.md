@@ -2,7 +2,7 @@
 title: "Your AI writes too much"
 description: "The edit I make most often to anything an AI writes is deleting half of it. Here's what goes and what stays."
 date: 2026-12-24
-weight: 2
+weight: 7
 ---
 
 I use AI every day, for code, docs, replies and issues. The instruction I repeat most is some version of "make it shorter".
