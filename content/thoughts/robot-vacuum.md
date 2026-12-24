@@ -16,4 +16,4 @@ And it works. I'd never clear a whole floor for myself on a normal Tuesday. For 
 
 Somebody told me to get a cleaner instead. I thought about it, but then you have to sort out a schedule, and there's always the worry that they're judging you, so you end up tidying before they come. Which is the same thing the robot makes me do, and the robot has no opinions about my kitchen.
 
-The robot is my homie.
+The robot is my pet.
