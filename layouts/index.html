@@ -1,0 +1,72 @@
+{{ define "main" }}
+{{ $t := where site.RegularPages "Section" "thoughts" }}{{ $mine := where $t "Params.side" "b" }}{{ $work := where $t "Params.side" "ne" "b" }}
+<main>
+<div class="side" id="side-a">
+<header class="band hero"><div class="in">
+<div><h1>Mirel Isaj</h1>
+<p>I help companies run distributed systems and AI agents in production. I have seven years in platform engineering behind me, so I can read the logs as well as run the meeting.</p>
+<p>Customer Success Architect at <a href="https://www.diagrid.io">Diagrid</a>, and Dapr contributor, based in Spain. Outside work I run raves and DJ.</p>
+<div class="btns"><a href="#thoughts">Read my thoughts</a><a href="#work">See my work</a><a href="#side-b">Flip to side B</a></div></div>
+<div class="deck"><svg id="deck" viewBox="0 0 720 640" role="group" aria-label="A record deck. Each track on the record is a job; the needle is on Diagrid."></svg></div>
+</div></header>
+<section class="band white" id="skills"><div class="in"><h2>What I'm good at</h2><div class="three">{{ range site.Data.skills }}
+<div><h3>{{ .title }}</h3><p>{{ .text }}</p><p class="k">{{ .tools }}</p></div>{{ end }}
+</div></div></section>
+<section class="band pink" id="thoughts"><div class="in"><h2>What I think</h2><div class="think">{{ range first 4 $work }}
+<article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}
+</div>
+<p class="more"><a href="{{ "thoughts.html" | relURL }}">All my thoughts</a></p></div></section>
+<section class="band white" id="work"><div class="in"><h2>Where I've worked</h2><div id="jobs">{{ range site.Data.jobs }}
+<div class="job" id="{{ .id }}"><div><h3>{{ .company }}</h3><span>{{ .role }}</span><span>{{ .dates }}</span></div><ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
+</div></div></section>
+<section class="band pink" id="open-source"><div class="in"><h2>Open source</h2><div class="oss">
+<div><div class="big">89</div><p>pull requests merged into the <a href="https://github.com/dapr">Dapr project</a> between 2025 and 2026.</p>{{ range site.Data.pulls }}<div class="bar"><div><span>{{ .name }}</span><span>{{ .count }}</span></div><i style="width:{{ mul (div (float .count) 35.0) 100 }}%"></i></div>{{ end }}</div>
+<ul class="pr">
+<li><a href="https://github.com/dapr/components-contrib/pull/4776">Stopped Redis pub/sub from blocking forever</a><br>Added a default read timeout, so a dead connection no longer hangs a consumer.</li>
+<li><a href="https://github.com/dapr/dapr/pull/9336">Fixed a metrics cardinality leak</a><br>Corrected how Dapr matches HTTP paths when it records metrics.</li>
+<li><a href="https://github.com/dapr/dapr/pull/10496">Added Workflow and Scheduler dashboards</a><br>Grafana dashboards for two parts of Dapr that were hard to see into.</li>
+<li><a href="https://github.com/dapr/components-contrib/pull/4330">Added OAuth support for Zeebe</a><br>Lets Dapr's Zeebe bindings connect to secured clusters.</li>
+<li><a href="https://github.com/diagrid-labs/diagrid-agent-factory">Diagrid Agent Factory</a><br>A demo I contribute to: agents turn GitHub issues into pull requests, and a person approves each one.</li>
+</ul></div>
+<div class="credit"><h3>Credit where it's due</h3><p>Most of my contributions came in the age of AI agents, which makes it much easier to turn up and be useful. The projects were already there because people in the community gave them years of blood, sweat and tears, many of them unpaid and long before any of these tools. I don't count myself among them. I'm grateful to them, and I try to send work that respects their time.</p></div></div></section>
+<div class="band turn"><a href="#side-b">Flip to side B: personal</a></div>
+</div>
+<div class="side" id="side-b">
+<section class="band night" id="raves"><div class="in"><div class="flip"><div><h2>Side B</h2>
+<p>This is the side without a job title. I run raves and I DJ. I've put on big, medium and small ones over the years, and these days I like the small ones best: good company, in a forest or a studio. I do it to bring people together, and I'm always trying to do it a bit better and look after the people who turn up.</p>
+<p>I co-founded the collective La Freidora, where we launched radio sessions and studio sessions alongside the raves. After that I made the HotPotatoKru collective, and I've done free parties and community gatherings too.</p>
+<p>I play drum and bass, jungle, dark psy and tribal techno, and the odd ambient set.</p>
+<div class="btns"><a href="#mixes">Hear my mixes</a><a href="#side-a">Flip to side A</a></div></div>
+<div class="deck"><svg id="deckb" viewBox="0 0 720 640" role="group" aria-label="The same record deck, side B. Each track on the record is a DJ mix."></svg><img class="stick" src="{{ "photos/wagon-sticker.webp" | relURL }}" alt="Sticker of a Space Wagon with pink cat whiskers" width="482" height="513"></div></div>
+<div class="pics"><img src="{{ "photos/forest.jpg" | relURL }}" alt="A forest at night with a campfire, and trees lit purple, red and green" width="1026" height="708" loading="lazy"><img src="{{ "photos/quarry.jpg" | relURL }}" alt="People dancing under a tarp roof lit purple and green, with the decks at the far end" width="577" height="574" loading="lazy"></div>
+<h3 class="sub">The story so far</h3><ol class="island">{{ range site.Data.island }}
+<li><b>{{ .when }}</b><div><h4>{{ .title }}</h4><p>{{ .text }}</p></div></li>{{ end }}
+</ol>
+<div class="hippo"><img src="{{ "photos/rogelio.jpg" | relURL }}" alt="Rogelio, a toy hippo, playing on the decks" width="900" height="900" loading="lazy"><div><h3>Meet Rogelio</h3><p>Rogelio is a toy hippo and our newest resident. DJing can be an ego-inflating hobby, as perhaps every creative hobby is, and I'd rather my own name was brandless. So I took myself out of my last studio session and put him in.</p><p><a href="{{ "thoughts/rogelio.html" | relURL }}">Why a hippo has my slot</a></p></div></div>
+</div></section>
+<section class="band pink" id="opinions"><div class="in"><h2>What I think over here</h2><div class="think">{{ range first 6 $mine }}
+<article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}
+</div><p class="more"><a href="{{ "thoughts.html" | relURL }}#personal">All my opinions</a></p></div></section>
+<section class="band night" id="gear"><div class="in"><h2>What I play on</h2>
+<div class="pics"><img src="{{ "photos/setup.jpg" | relURL }}" alt="The whole setup in a wood-panelled studio: a row of players, mixer and turntables on a long shelf, with a speaker lit up in green and yellow" width="932" height="680" loading="lazy"><img src="{{ "photos/turntable.jpg" | relURL }}" alt="A record on a silver turntable next to the Xone:43C mixer" width="932" height="900" loading="lazy"></div>
+<ul class="kit">
+<li><b>Two Reloop RP-7000 MK2 turntables.</b> For playing vinyl.</li>
+<li><b>Two Denon DJ SC5000M Prime players.</b> Motorised platters, bought second hand.</li>
+<li><b>Allen &amp; Heath Xone:43C mixer.</b> I record through it too, because it has USB built in. It gets used enough that I've just bought new channel faders for it.</li></ul>
+<div id="mixes"><h3 class="sub">Mixes</h3><div class="mixes">{{ range site.Data.mixes }}
+<div class="mix" id="{{ .id }}" data-short="{{ .short | default .title }}"><a href="https://soundcloud.com/mirelpotatokru/{{ .url }}" data-track="{{ .track }}" data-title="{{ .title }}"><img src="{{ printf "mixes/%s.jpg" .id | relURL }}" alt="" width="500" height="500" loading="lazy"><span>Play</span></a><h4>{{ .title }}</h4><p>{{ .genre }}</p><p>{{ .mins }} minutes, {{ .year }}</p></div>{{ end }}
+</div></div></div></section>
+<section class="band white" id="cars"><div class="in"><h2>Cars that carried it all</h2><div class="three cars">
+<div><img src="{{ "photos/merc.jpg" | relURL }}" alt="A grey Mercedes estate at night with pallets and tarps strapped to the roof" width="1028" height="686" loading="lazy"><h3>Mercedes E350 estate, 2014</h3><p>A powerful rave machine that could carry everything. It did loads of events at Blackford Quarry in Edinburgh, sometimes with the pallets and tarps strapped to the roof. When I moved to Spain my parents bought it from me, so it's still very much the family car.</p></div>
+<div><img src="{{ "photos/spacewagon.jpg" | relURL }}" alt="A sticker of the Space Wagon with pink cat whiskers, a nose and eyelids drawn on the front, and Space Wagon scrawled underneath" width="900" height="900" loading="lazy"><h3>Mitsubishi Space Wagon, 1998</h3><p>My island car, also known as the Miaow Wagon after someone gave it whiskers. It was covered in graffiti and a bit of a cultural icon by the end. It carried the gear and took the ferry to the mainland. Then in 2026 a coolant leak finished it, and the engine went up in flames.</p></div>
+<div><img src="{{ "photos/terrano.jpg" | relURL }}" alt="A dark grey Nissan Terrano with its door open, parked on grass under a rocky hillside" width="932" height="932" loading="lazy"><h3>Nissan Terrano, 1991</h3><p>A three-litre V6 4x4, officially registered as a historic vehicle in 2026. It's had new filters, oil and belts. Door seals, the timing belt, the radiator and some rust are next.</p></div>
+</div></div></section>
+<section class="band pink" id="off-the-clock"><div class="in"><h2>Also</h2><div class="think">
+<div><h3>Quiet PCs</h3><p>I build fast machines that make as little noise as possible. It started at university, trying to sleep next to overnight CFD simulations on a watercooled i5 with a GTX 970.</p><p>I swapped in Corsair's quiet AF120 and SP120 fans, then a big Noctua NH-U14S air cooler. The Noctua was so good that I bought a new bracket and moved it to the next build, with a Ryzen 9 3900 and an RTX 2070 Super.</p></div>
+<div><h3>Modern history</h3><p>I'm always happy to talk about it.</p></div>
+</div></div></section>
+<div class="band turn"><a href="#side-a">Flip to side A: professional</a></div>
+</div>
+</main>
+{{ end }}
+{{ define "scripts" }}<script src="{{ "deck.js" | relURL }}"></script>{{ end }}

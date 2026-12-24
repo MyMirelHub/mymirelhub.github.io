@@ -1,0 +1,44 @@
+# Newest first.
+- id: diagrid
+  company: "Diagrid"
+  role: "Customer Success Architect"
+  dates: "2025 to now, remote"
+  points:
+    - "Technical advisor to enterprise teams running Dapr for durable workflows and AI agents."
+    - "Lead architecture reviews, onboarding and workshops on workflows, agents, observability and resilience."
+    - "Bring production problems back to engineering, and contribute fixes to Dapr myself."
+    - "Built AI workflows that combine support, notes and meeting history into one view of account health."
+- id: pgs
+  company: "PGS / TGS"
+  role: "Platform Engineer"
+  dates: "2023 to 2025, UK remote"
+  points:
+    - "Architected an AWS, GCP and Kubernetes platform for data-intensive geoscience work, with KEDA autoscaling."
+    - "Wrote Go operators connecting Jira, Entra and GitLab."
+    - "Created a developer portal covering more than 4,000 services."
+- id: squiz
+  company: "Squiz"
+  role: "DevOps Engineer"
+  dates: "2022 to 2023, UK remote"
+  points:
+    - "Drove adoption of Crossplane for AWS and modernised older CloudFormation stacks."
+    - "Delivered self-service provisioning and GitOps standards for product teams."
+- id: teamwork
+  company: "Teamwork"
+  role: "Site Reliability Engineer"
+  dates: "2022, UK remote"
+  points:
+    - "First SRE hire. Built observability from scratch and cut recovery time from hours to minutes."
+    - "Set up SLOs, on-call runbooks and post-mortems."
+- id: igs
+  company: "Intelligent Growth Solutions"
+  role: "Site Reliability Engineer"
+  dates: "2020 to 2021, Edinburgh and remote"
+  points:
+    - "Built cloud infrastructure, CI/CD and monitoring for a vertical farming company ahead of its first commercial rollout."
+- id: koodoo
+  company: "Koodoo"
+  role: "Site Reliability Engineer"
+  dates: "2019 to 2020, London"
+  points:
+    - "One of a two-person platform team that scaled from the first client to powering 40% of UK mortgage searches."

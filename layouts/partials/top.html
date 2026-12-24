@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+{{ $side := .Params.side | default "a" }}<html lang="en" data-side="{{ $side }}"{{ if .IsHome }} data-home{{ end }}><head><meta charset="utf-8">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="{{ "style.css" | relURL }}"></head><body>
+{{ if .IsHome }}<script>{const d=document.documentElement;d.classList.add('js');if(/^#(side-b|raves|opinions|gear|mixes|cars|off-the-clock)$/.test(location.hash))d.dataset.side='b'}</script>{{ end }}
+{{ $h := cond .IsHome "" ("index.html" | relURL) }}<header class="top"><div class="sw" role="group" aria-label="Side of the record"><a href="{{ $h }}#side-a"{{ if and (not .IsHome) (eq $side "a") }} aria-current="true"{{ end }}><b>Side A</b> Professional</a><a href="{{ $h }}#side-b"{{ if eq $side "b" }} aria-current="true"{{ end }}><b>Side B</b> Personal</a></div>
+<nav aria-label="Sections">{{ range slice (slice "a" "skills" "Skills") (slice "a" "thoughts" "Thoughts") (slice "a" "work" "Work") (slice "a" "open-source" "Open source") (slice "b" "raves" "Raves") (slice "b" "opinions" "Opinions") (slice "b" "gear" "Gear") (slice "b" "mixes" "Mixes") (slice "b" "cars" "Cars") }}<a class="s{{ index . 0 }}" href="{{ $h }}#{{ index . 1 }}">{{ index . 2 }}</a>{{ end }}<a href="{{ $h }}#contact">Contact</a></nav></header>

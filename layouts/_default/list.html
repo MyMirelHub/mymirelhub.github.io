@@ -1,0 +1,3 @@
+{{ define "main" }}<main>{{ $b := where .Pages "Params.side" "b" }}{{ $a := where .Pages "Params.side" "ne" "b" }}
+<section class="band pink"><div class="in"><h1>What I think about work</h1><div class="think">{{ range $a }}<article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}</div></div></section>
+<section class="band night" id="personal"><div class="in"><h2>What I think about raves and everything else</h2><div class="think">{{ range $b }}<article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}</div></div></section></main>{{ end }}
