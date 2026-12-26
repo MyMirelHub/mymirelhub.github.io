@@ -2,7 +2,7 @@
 title: "A demo should break with one button"
 description: "Most demos about surviving failure ask the audience to take your word for it. I'd rather they saw it happen."
 date: 2026-12-24
-weight: 10
+weight: 11
 ---
 
 I've sat through plenty of demos about software surviving failure, and given a few. A lot of them go the same way. The presenter kills something in one terminal, sends a request in another, scrolls through some logs and then tells the room what they would have seen.

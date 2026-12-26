@@ -2,7 +2,7 @@
 title: "Use events to tell people things, and workflows to finish things"
 description: "Events are good for announcing that something happened. If several steps all have to finish, somebody needs to hold the list."
 date: 2026-12-24
-weight: 2
+weight: 3
 ---
 
 An event is a message that says something happened. Whoever cares can listen, and the sender doesn't need to know who they are. I like events, and for that job I'd use them all day.

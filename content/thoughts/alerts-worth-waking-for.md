@@ -2,7 +2,7 @@
 title: "Alerts worth waking somebody up for"
 description: "Two failures a minute can be nothing or a full outage. An alert has to know which before it rings anybody's phone."
 date: 2026-12-24
-weight: 13
+weight: 14
 ---
 
 The easiest alert to write is "tell me when there's an error", and it's also the one everybody has muted by the second week. Errors happen in healthy systems all the time. The network hiccups, something retries, it works the second time and nobody needed to know.

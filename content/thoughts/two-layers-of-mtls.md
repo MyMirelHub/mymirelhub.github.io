@@ -2,8 +2,7 @@
 title: "Two layers of encryption are fine"
 description: "Encrypting the same traffic twice looks wasteful. Before you turn one layer off, check what else it was doing."
 date: 2026-12-24
-weight: 3
-home: true
+weight: 4
 ---
 
 Sometimes you find the same traffic being encrypted twice, by two different layers of a system. Sooner or later somebody notices, says it's wasteful and suggests turning one of them off. It's a fair question, and I'd usually still leave both on.

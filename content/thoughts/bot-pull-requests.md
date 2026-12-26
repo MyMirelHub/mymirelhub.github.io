@@ -2,7 +2,7 @@
 title: "AI agents have flipped open source contributions upside down"
 description: "Bot pull requests now arrive within seconds of an issue being opened. I think projects should either reject them automatically or take the human out of the loop."
 date: 2026-12-24
-weight: 7
+weight: 8
 ---
 
 There was a time when any contribution to an open source project was welcome. It helped the community, it was part of the philosophy, and it took some work off overburdened maintainers.

@@ -2,7 +2,7 @@
 title: "An incident that keeps coming back isn't fixed"
 description: "If a restart keeps fixing it, something is still broken. Here's one I followed all the way down."
 date: 2026-12-24
-weight: 14
+weight: 15
 ---
 
 A workaround is a perfectly good thing to have at two in the morning. It becomes a problem when it's still there three months later and everyone has learned to live with it.
