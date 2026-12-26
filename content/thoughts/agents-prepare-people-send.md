@@ -17,8 +17,12 @@ The other thing I'm careful with is scores. An agent will happily tell you that 
 
 I also want it to say what it couldn't see or couldn't confirm. If it had no access to the tickets that day, "no problems found" is a very misleading sentence.
 
+{{< fig-agents >}}
+
 ## What it's good for
 
 What I get back is time, and I'd like to spend it on the bits that need a person, like the difficult call, the relationship, or working out what somebody is really asking for. If I used that time to send three times as many emails, I think I'd have missed the point.
 
 It also helps with the main job. I spend my days with teams who are putting agents into production, and they worry about the same things. What happens when it stops halfway, who approved this, how do we know what it did. I have to answer the same questions about my own, so at least we can compare notes.
+
+If you want to see the idea running, I built a [public demo](https://github.com/diagrid-labs/diagrid-agent-factory) of it for code. One agent writes a fix and another reviews it, and then the whole thing stops and waits for a person to approve before a pull request opens. It can wait a whole day, and nothing goes out in the meantime.

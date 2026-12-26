@@ -9,6 +9,8 @@ In reliability work, quiet is the goal. If nobody rings, the week has gone well.
 
 A customer who opens no tickets might be doing brilliantly. They might also be very good engineers who don't need you, and who will wonder at some point what they're paying for. Or the project never made it to production, or the person who believed in it has changed jobs. From where I'm sitting all of these look the same, so I count silence as something to find out about.
 
+{{< fig-quiet >}}
+
 The noisy ones worry me less than you'd think. Somebody who sends five questions a week and complains about the docs is using the thing, and they still believe that telling you will change something.
 
 ## Finding out

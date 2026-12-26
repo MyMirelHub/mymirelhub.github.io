@@ -9,6 +9,8 @@ Engineers love a trial. You get a new toy, a few weeks and permission to play wi
 
 So I like to have the slightly awkward conversation first. What does this have to prove, by what date, and if it does, what will you decide? If nobody can answer the last one, it's a science project. Those can be great fun, but we should both know that's what we're doing.
 
+{{< fig-trial >}}
+
 ## Why now?
 
 The question I find most useful in a first meeting has nothing to do with technology. I want to know why they're looking at this now and not six months ago. Sometimes there's a real answer, a system that has to be moved by spring or an outage nobody wants to repeat, and then you know what matters and what you can leave out.

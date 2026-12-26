@@ -15,7 +15,10 @@
 </div></div></section>
 <section class="band pink" id="built"><div class="in"><h2>What I've built lately</h2><div class="three">{{ range site.Data.builds }}
 <div><h3>{{ .title }}</h3><p>{{ .text }}</p></div>{{ end }}
-</div></div></section>
+</div>
+<h3 class="sub" id="demos">Demos you can open</h3><ul class="pr demos">{{ range site.Data.demos }}
+<li><a href="{{ .url }}">{{ .title }}</a><br>{{ .text }}</li>{{ end }}
+</ul></div></section>
 <section class="band white" id="thoughts"><div class="in"><h2>What I think</h2><div class="think">{{ range first 6 $work }}
 <article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}
 </div>
@@ -31,7 +34,6 @@
 <li><a href="https://github.com/dapr/dapr/pull/10496">Added Workflow and Scheduler dashboards</a><br>Grafana dashboards for two parts of Dapr that were hard to see into.</li>
 <li><a href="https://github.com/dapr/dapr/pull/10511">Closed a gap in message tracing</a><br>Messages that arrived without trace details used to vanish from the trace. Now each one starts a new trace.</li>
 <li><a href="https://github.com/dapr/components-contrib/pull/4330">Added OAuth support for Zeebe</a><br>Lets Dapr's Zeebe bindings connect to secured clusters.</li>
-<li><a href="https://github.com/diagrid-labs/diagrid-agent-factory">Diagrid Agent Factory</a><br>A demo I contribute to: agents turn GitHub issues into pull requests, and a person approves each one.</li>
 </ul></div>
 <div class="credit"><h3>Credit where it's due</h3><p>Most of my contributions came in the age of AI agents, which makes contributing much easier. Dapr exists because people in the community put years of blood, sweat and tears into it before any of these tools were around. I don't count myself among them, and I'm grateful for what they built.</p></div></div></section>
 <div class="band turn"><a href="#side-b">Flip to side B: personal</a></div>

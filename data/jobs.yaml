@@ -5,11 +5,12 @@
   dates: "2025 to now, remote"
   points:
     - "Look after a portfolio of enterprise accounts running Dapr for durable workflows and AI agents, on both the technical and the commercial side."
+    - "Work with customers in Europe, Asia and North America, from the developers to the people who decide on the renewal."
     - "Before the sale, lead discovery, demos and architecture workshops, and own the technical side of the deal."
     - "After it, run onboarding, architecture reviews and health reviews, own renewals and retention, and bring growth opportunities to the account executives."
     - "First in line for serious production incidents, coordinating the customer and engineering until they're solved."
     - "Act as a technical product manager for customer needs, and fix some of the problems in Dapr myself."
-    - "Build demos for the sales team, and AI agents that help our own team with support tickets and account health."
+    - "Build demos for the sales team, hands-on examples for customers' developers, and AI agents that help our own team with support tickets and account health."
 - id: pgs
   company: "PGS / TGS"
   role: "Platform Engineer"

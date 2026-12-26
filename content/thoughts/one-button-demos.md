@@ -13,6 +13,8 @@ The failure is the whole point of a demo like this, so I'd put the work into mak
 
 One I've worked on has ten AI agents, each paying money into an account one dollar at a time, while you kill the servers they run on. With the recovery in place every account still ends on exactly $200. Next to it is the same thing without the recovery, and there some of the accounts just stop. You can see the difference from the back row, and nobody has to explain the logs.
 
+{{< fig-demo >}}
+
 ## One command each
 
 I like one command or one button for each scenario. It breaks the thing, makes the call, shows the result and cleans up after itself, so the next one starts fresh. I also do it for myself. When I'm nervous and somebody has asked a question in the middle, I don't want to be remembering which of four terminals I'm in.

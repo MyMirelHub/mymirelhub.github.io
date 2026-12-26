@@ -19,6 +19,8 @@ Software built only on events can end up like that. Each part reacts to the one 
 
 A workflow is the friend with the list. One piece of code knows the steps, ticks them off as they're done, and notices when one is late. If a step fails it can try again or undo the earlier ones, and if somebody asks how it's going, there's one place to look.
 
+{{< fig-party >}}
+
 It costs something. Writing everything down takes time and storage, and after a crash a step might run twice, so each one has to be safe to repeat. For a million tiny messages where losing one doesn't matter, I wouldn't bother.
 
 ## How I'd choose

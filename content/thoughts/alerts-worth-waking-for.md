@@ -13,6 +13,8 @@ I set up on-call from scratch in an earlier job, and more recently I wrote a set
 
 Say something is failing twice a minute. If it's being asked to do a hundred things a minute, that's two percent and probably noise. If it's being asked to do two things a minute, everything is failing and you have an outage. It's the same number on the graph, so I nearly always alert on the share that fails and not on the count.
 
+{{< fig-alerts >}}
+
 I also like the alert to name the culprit. If you add everything up into one figure, a single broken database disappears behind nine healthy ones, and whoever gets woken up has to start by finding out what you could have told them.
 
 ## Silence is confusing

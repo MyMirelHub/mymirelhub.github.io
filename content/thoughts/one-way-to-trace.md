@@ -15,6 +15,8 @@ It gets messy when the app already describes itself. Dapr runs as a small helper
 
 I'd send everything to an OpenTelemetry collector, and let the collector pass it on to the tool. The app's job is to say what happened, and the collector's job is to get it to the right place. If you change tools next year, you change the collector and leave the apps alone.
 
+{{< fig-trace >}}
+
 You can keep the agent for your own code if you like it, just tell it to leave the sidecar out. That's the setup in the [Dynatrace guide](https://docs.dapr.io/operations/observability/tracing/otel-collector/open-telemetry-collector-dynatrace/) I wrote for the Dapr docs, and it's one line of configuration.
 
 ## The gaps are the annoying part
