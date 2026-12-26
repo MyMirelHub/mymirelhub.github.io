@@ -7,6 +7,3 @@
 - title: "Tracing raw Kafka messages"
   url: "https://github.com/diagrid-labs/dapr-kafka-rawpayload-tracing-lab"
   text: "I made the first version and a colleague has kept it up to date since. Messages that arrive with no trace details still get a trace, and the message itself isn't touched."
-- title: "An online shop that runs on workflows"
-  url: "https://github.com/diagrid-labs/catalyst-order-workflow-dotnet"
-  text: "A team effort. It follows an order through stock and notifications, and my part was mostly getting it running on Kubernetes and writing the instructions."

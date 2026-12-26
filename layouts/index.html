@@ -29,7 +29,7 @@
 <h3 class="sub" id="demos">Demos you can open</h3><ul class="pr demos">{{ range site.Data.demos }}
 <li><a href="{{ .url }}">{{ .title }}</a><br>{{ .text }}</li>{{ end }}
 </ul></div></section>
-<section class="band white" id="thoughts"><div class="in"><h2>What I think</h2><div class="think">{{ range first 6 $work }}
+<section class="band white" id="thoughts"><div class="in"><h2>What I think</h2><div class="think">{{ range where $work "Params.home" true }}
 <article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}
 </div>
 <p class="more"><a href="{{ "thoughts.html" | relURL }}">All my thoughts</a></p></div></section>
@@ -40,10 +40,8 @@
 <div><div class="big">89</div><p>pull requests merged into the <a href="https://github.com/dapr">Dapr project</a> between 2025 and 2026.</p>{{ range site.Data.pulls }}<div class="bar"><div><span>{{ .name }}</span><span>{{ .count }}</span></div><i style="width:{{ mul (div (float .count) 35.0) 100 }}%"></i></div>{{ end }}</div>
 <ul class="pr">
 <li><a href="https://github.com/dapr/components-contrib/pull/4776">Stopped Redis pub/sub from blocking forever</a><br>Quiet subscriptions leaked a connection each time they restarted. They now use the three-second timeout the docs describe.</li>
-<li><a href="https://github.com/dapr/dapr/pull/9336">Fixed a metrics cardinality leak</a><br>Corrected how Dapr matches HTTP paths when it records metrics.</li>
 <li><a href="https://github.com/dapr/dapr/pull/10496">Added Workflow and Scheduler dashboards</a><br>Grafana dashboards for two parts of Dapr that were hard to see into.</li>
 <li><a href="https://github.com/dapr/dapr/pull/10511">Closed a gap in message tracing</a><br>Messages that arrived without trace details used to vanish from the trace. Now each one starts a new trace.</li>
-<li><a href="https://github.com/dapr/components-contrib/pull/4330">Added OAuth support for Zeebe</a><br>Lets Dapr's Zeebe bindings connect to secured clusters.</li>
 </ul></div>
 <div class="credit"><h3>Credit where it's due</h3><p>Most of my contributions came in the age of AI agents, which makes contributing much easier. Dapr exists because people in the community put years of blood, sweat and tears into it before any of these tools were around. I don't count myself among them, and I'm grateful for what they built.</p></div></div></section>
 <div class="band turn"><a href="#side-b">Flip to side B: personal</a></div>

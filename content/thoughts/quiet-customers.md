@@ -2,7 +2,7 @@
 title: "A quiet customer isn't always a happy one"
 description: "No tickets can mean everything works. It can also mean they never went live, or they've stopped bothering to tell you."
 date: 2026-12-24
-weight: 3
+weight: 10
 ---
 
 In reliability work, quiet is the goal. If nobody rings, the week has gone well. With customers I don't trust it as much.

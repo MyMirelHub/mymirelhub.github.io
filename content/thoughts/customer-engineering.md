@@ -2,7 +2,7 @@
 title: "Customer engineering is platform work with other people's developers"
 description: "I spent years building platforms for developers in my own company. Now I help developers in other companies, and it's mostly the same job."
 date: 2026-12-24
-weight: 1
+weight: 7
 ---
 
 I spent about seven years in platform engineering and SRE, and my users were developers in the same company. If the platform was confusing, they found me on Slack and told me.
@@ -17,7 +17,7 @@ If the same question keeps coming back, I treat it as a bug. There was a page in
 
 Then there are defaults. Most teams want somebody to tell them the sensible way to do it. Some have a good reason to do it differently, and then my job is to tell them what they're taking on and help them do it well. Internal platforms that forced everybody down one road usually ended up with people building their own road next to it.
 
-I've been on call too, so I know how it feels when production is down and the vendor asks for another log bundle. I try [not to be that vendor](questions-worth-asking.html).
+I've been on call too, so I know how it feels when production is down and the vendor asks for another log bundle. I try [not to be that vendor](missing-data.html).
 
 ## What's different
 

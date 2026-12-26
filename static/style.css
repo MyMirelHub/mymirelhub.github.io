@@ -126,3 +126,4 @@ h1+.think{margin-top:clamp(24px,3vw,40px)}
 .dots{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;max-width:220px}.dots i{aspect-ratio:1;border-radius:50%;background:var(--line)}.dots .bad{background:var(--hot)}
 @media(max-width:620px){.flow{grid-auto-flow:row}.flow li+li::before{content:"\2193";right:auto;left:0;width:100%;top:auto;bottom:100%;translate:0;line-height:32px}.post .maybe{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lead{margin:14px 0 clamp(28px,3.5vw,44px);max-width:64ch}.sum{font-family:var(--disp),sans-serif;font-size:clamp(27px,2.7vw,36px);line-height:1.1;color:var(--hot)}
+@media(min-width:821px){#thoughts .think,.demos{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(28px,4vw,56px)}}

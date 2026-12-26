@@ -2,7 +2,8 @@
 title: "Let the agent prepare, and let a person press send"
 description: "I use AI agents for a lot of my customer work. They read, remember and draft, and none of them get to talk to a customer."
 date: 2026-12-24
-weight: 2
+weight: 4
+home: true
 ---
 
 A lot of looking after customers is remembering things. What did we promise on the last call, who has left the company, which bug were they waiting for, when is the renewal. It's spread over tickets, notes, recordings and chat, and before a busy day of meetings it's the first thing you skip.
