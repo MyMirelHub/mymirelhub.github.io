@@ -22,6 +22,8 @@ I'm not much of one. Or maybe I am, I go back and forth. I wasn't raised there, 
 
 I do think that if you want things to get better for your people, you can't deny, deflect or explain away what some of them do. If Albanians are near the top of the crime and drug statistics, we should say so, because you can't fix a problem you won't admit to. Too many nationalists do the opposite. They deny it, or they point at somebody else, or they're secretly quite pleased with the gangster image, which is a pity, because the rest of us have to carry it around.
 
+Personally, I don't know, I see myself more as a child of the world. I run raves, and we take everybody, whatever they believe, wherever they're from and whoever they love. More often than not, nationality feels like an archaic idea to me.
+
 ## The compliment
 
 What I've had myself is the softer kind of racism. The one I've often heard is "you don't look Albanian to me". They think they're being nice. What I hear is that they had a picture in their head of what an Albanian is, it wasn't a good one, and I've been let off. It's how you'd praise a well-dressed pet.
