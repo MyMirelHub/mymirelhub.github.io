@@ -2,7 +2,7 @@
 title: "Two layers of encryption are fine"
 description: "Encrypting the same traffic twice looks wasteful. Before you turn one layer off, check what else it was doing."
 date: 2026-12-24
-weight: 2
+weight: 3
 home: true
 ---
 

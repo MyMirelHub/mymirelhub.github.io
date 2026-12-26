@@ -2,7 +2,7 @@
 title: "A trial needs an ending"
 description: "Before anybody installs anything, agree on what the trial has to prove, by when, and what happens if it works."
 date: 2026-12-24
-weight: 8
+weight: 9
 ---
 
 Engineers love a trial. You get a new toy, a few weeks and permission to play with it, and I'm no better than anybody else. The trouble comes at the end, when it worked and everybody is pleased and nobody knows what happens next.

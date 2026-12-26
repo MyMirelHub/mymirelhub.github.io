@@ -2,7 +2,7 @@
 title: "Customer engineering is platform work with other people's developers"
 description: "I spent years building platforms for developers in my own company. Now I help developers in other companies, and it's mostly the same job."
 date: 2026-12-24
-weight: 7
+weight: 8
 ---
 
 I spent about seven years in platform engineering and SRE, and my users were developers in the same company. If the platform was confusing, they found me on Slack and told me.

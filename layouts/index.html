@@ -4,7 +4,7 @@
 <div class="side" id="side-a">
 <header class="band hero"><div class="in">
 <div><div class="me"><img src="{{ "photos/portrait.jpg" | relURL }}" alt="Black and white portrait of Mirel" width="480" height="480"><h1>Mirel Isaj</h1></div>
-<p>I'm a customer success architect at <a href="https://www.diagrid.io">Diagrid</a>. I help enterprise teams design cloud native systems and AI agents on <a href="https://dapr.io">Dapr</a>, from the first whiteboard to running it in production, and I stay with them through to the renewal.</p>
+<p>I'm a cloud native platform engineer and customer success architect, currently at <a href="https://www.diagrid.io">Diagrid</a>. I help enterprise teams design distributed systems and AI agents on <a href="https://dapr.io">Dapr</a>, from the first whiteboard to running it in production, and I stay with them through to the renewal.</p>
 <p>I'm very technical, very much a people person, and I have opinions about most things. I spent seven years in platform engineering, so I'm happy in the code, and I send fixes to Dapr, the open source project our customers build on. I'm from Albania, spent years in the UK and now live in Spain.</p>
 <p>This site has two sides, like a record. Side A is my work and what I think about it. <a href="#side-b">Side B</a> is my personal life and reflections.</p>
 <div class="btns"><a href="#thoughts">Read my thoughts</a><a href="#work">See my work</a><a href="#side-b">Flip to side B</a></div></div>
@@ -13,7 +13,7 @@
 <section class="band white" id="architecture"><div class="in"><h2>Architecture I work on</h2>
 <p class="lead">A lot of my work is helping teams decide how to build something, and then making sure it still holds up in production. These are the kinds of questions I get, and where I tend to land.</p>
 <div class="three">{{ range site.Data.architecture }}
-<div><h3>{{ .title }}</h3><p>{{ .text }}</p></div>{{ end }}
+<div><h3>{{ .title }}</h3><p>{{ .text }}</p>{{ with .link }}<p class="more"><a href="{{ . | relURL }}">Read the design</a></p>{{ end }}</div>{{ end }}
 </div></div></section>
 <section class="band pink" id="impact"><div class="in"><h2>What changes when I join</h2>
 <p class="lead">I usually turn up when something is missing or keeps breaking, and I build it with the people who'll be using it. I try to leave a team with something it can run without me.</p>

@@ -2,7 +2,7 @@
 title: "Pick one thing to do your tracing"
 description: "Monitoring agents that work everything out by themselves are lovely until two of them look at the same app. I'd rather have one boring pipeline."
 date: 2026-12-24
-weight: 3
+weight: 4
 ---
 
 I've spent a lot of time getting traces out of Dapr and into whatever monitoring tool a team already pays for, first Dynatrace and later Elastic, and I keep ending up with the same advice, which is to let one thing do the tracing and make sure you know which one it is.

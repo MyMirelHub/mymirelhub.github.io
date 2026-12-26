@@ -2,7 +2,7 @@
 title: "Let the agent prepare, and let a person press send"
 description: "I use AI agents for a lot of my customer work. They read, remember and draft, and none of them get to talk to a customer."
 date: 2026-12-24
-weight: 4
+weight: 5
 home: true
 ---
 
