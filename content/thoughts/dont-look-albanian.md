@@ -24,7 +24,7 @@ Things at home don't help. In my opinion the government back home is extremely c
 
 I'm not much of one. Or maybe I am, I go back and forth. I wasn't raised there, yet my family, my language, my ethnicity and a lot of my habits are Albanian. We've suffered a lot as a people, and I'm proud that we were stubborn enough to still be on a map today.
 
-I do think that if you want things to get better for your people, you can't deny, deflect or explain away what some of them do. If Albanians are near the top of the crime and drug statistics, we should say so, because you can't fix a problem you won't admit to. Too many nationalists do the opposite. They deny it, or they point at somebody else, or they're secretly quite pleased with the gangster image, which is a pity, because the rest of us have to carry it around.
+I do think that if you want things to get better for your people, you can't deny, deflect or explain away what some of them do. If Albanians are near the top of the crime and drug statistics, we should say so, because you can't fix a problem you won't recognise. Too many nationalists do the opposite. They deny it, or they point at somebody else, or they're secretly quite pleased with the gangster image, which is a pity, because the rest of us have to carry it around.
 
 Personally, I don't know, I see myself more as a child of the world. I run raves, and we take everybody, whatever they believe, wherever they're from and whoever they love. More often than not, nationality feels like an archaic idea to me.
 
