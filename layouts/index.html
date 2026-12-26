@@ -4,34 +4,39 @@
 <div class="side" id="side-a">
 <header class="band hero"><div class="in">
 <div><div class="me"><img src="{{ "photos/portrait.jpg" | relURL }}" alt="Black and white portrait of Mirel" width="480" height="480"><h1>Mirel Isaj</h1></div>
-<p>I'm a customer engineer at <a href="https://www.diagrid.io">Diagrid</a>, and I work on cloud native systems, AI agents and <a href="https://dapr.io">Dapr</a>. I'm with enterprise teams from the first demo through to the renewal, and I'm there when production breaks in between.</p>
+<p>I'm a customer success architect at <a href="https://www.diagrid.io">Diagrid</a>. I help enterprise teams design cloud native systems and AI agents on <a href="https://dapr.io">Dapr</a>, from the first whiteboard to running it in production, and I stay with them through to the renewal.</p>
 <p>I'm very technical, very much a people person, and I have opinions about most things. I spent seven years in platform engineering, so I'm happy in the code, and I send fixes to Dapr, the open source project our customers build on. I'm from Albania, spent years in the UK and now live in Spain.</p>
 <p>This site has two sides, like a record. Side A is my work and what I think about it. <a href="#side-b">Side B</a> is my personal life and reflections.</p>
 <div class="btns"><a href="#thoughts">Read my thoughts</a><a href="#work">See my work</a><a href="#side-b">Flip to side B</a></div></div>
 <div class="deck"><svg id="deck" viewBox="0 0 720 640" role="group" aria-label="A record deck. Each track on the record is a job; the needle is on Diagrid."></svg></div>
 </div></header>
-<section class="band white" id="impact"><div class="in"><h2>What changes when I join</h2>
+<section class="band white" id="architecture"><div class="in"><h2>Architecture I work on</h2>
+<p class="lead">A lot of my work is helping teams decide how to build something, and then making sure it still holds up in production. These are the kinds of questions I get, and where I tend to land.</p>
+<div class="three">{{ range site.Data.architecture }}
+<div><h3>{{ .title }}</h3><p>{{ .text }}</p></div>{{ end }}
+</div></div></section>
+<section class="band pink" id="impact"><div class="in"><h2>What changes when I join</h2>
 <p class="lead">I usually turn up when something is missing or keeps breaking, and I build it with the people who'll be using it. I try to leave a team with something it can run without me.</p>
 <div class="three">{{ range site.Data.impact }}
 <div><h3 class="sum">{{ .figure }}</h3><p>{{ .text }}</p></div>{{ end }}
 </div></div></section>
-<section class="band pink" id="skills"><div class="in"><h2>What I'm good at</h2><div class="three">{{ range site.Data.skills }}
+<section class="band white" id="skills"><div class="in"><h2>What I'm good at</h2><div class="three">{{ range site.Data.skills }}
 <div><h3>{{ .title }}</h3><p>{{ .text }}</p><p class="k">{{ .tools }}</p></div>{{ end }}
 </div></div></section>
-<section class="band white" id="built"><div class="in"><h2>What I've built lately</h2><div class="three">{{ range site.Data.builds }}
+<section class="band pink" id="built"><div class="in"><h2>What I've built lately</h2><div class="three">{{ range site.Data.builds }}
 <div><h3>{{ .title }}</h3><p>{{ .text }}</p></div>{{ end }}
 </div>
 <h3 class="sub" id="demos">Demos you can open</h3><ul class="pr demos">{{ range site.Data.demos }}
 <li><a href="{{ .url }}">{{ .title }}</a><br>{{ .text }}</li>{{ end }}
 </ul></div></section>
-<section class="band pink" id="thoughts"><div class="in"><h2>What I think</h2><div class="think">{{ range first 6 $work }}
+<section class="band white" id="thoughts"><div class="in"><h2>What I think</h2><div class="think">{{ range first 6 $work }}
 <article><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></article>{{ end }}
 </div>
 <p class="more"><a href="{{ "thoughts.html" | relURL }}">All my thoughts</a></p></div></section>
-<section class="band white" id="work"><div class="in"><h2>Where I've worked</h2><p class="lead">I've been a contractor for a good part of my career, a bit of a journeyman, which is why some of these are short.</p><div id="jobs">{{ range site.Data.jobs }}
+<section class="band pink" id="work"><div class="in"><h2>Where I've worked</h2><p class="lead">I've been a contractor for a good part of my career, a bit of a journeyman, which is why some of these are short.</p><div id="jobs">{{ range site.Data.jobs }}
 <div class="job" id="{{ .id }}"><div><h3>{{ .company }}</h3><span>{{ .role }}</span><span>{{ .dates }}</span></div><ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
 </div></div></section>
-<section class="band pink" id="open-source"><div class="in"><h2>Open source</h2><div class="oss">
+<section class="band white" id="open-source"><div class="in"><h2>Open source</h2><div class="oss">
 <div><div class="big">89</div><p>pull requests merged into the <a href="https://github.com/dapr">Dapr project</a> between 2025 and 2026.</p>{{ range site.Data.pulls }}<div class="bar"><div><span>{{ .name }}</span><span>{{ .count }}</span></div><i style="width:{{ mul (div (float .count) 35.0) 100 }}%"></i></div>{{ end }}</div>
 <ul class="pr">
 <li><a href="https://github.com/dapr/components-contrib/pull/4776">Stopped Redis pub/sub from blocking forever</a><br>Quiet subscriptions leaked a connection each time they restarted. They now use the three-second timeout the docs describe.</li>

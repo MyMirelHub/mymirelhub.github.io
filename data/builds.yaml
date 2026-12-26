@@ -1,6 +1,6 @@
 - title: "Demos"
   text: "I like a demo where you can break things yourself. I've built or worked on ones where you kill servers while AI agents move money between accounts, cap what an agent can spend and watch it stop halfway, or tamper with an agent's records and see it get caught. They're for people who have seen an agent work once and want to know what it does on a bad day."
 - title: "Agents for my own job"
-  text: "I'm building two for our customer team. One looks into each support ticket, checks the code and drafts an answer. The other remembers what was said on calls and gets us ready for the next one, so we turn up knowing what we promised. A person approves everything and sends every reply."
+  text: "I'm building two for our customer team. One takes a technical question, checks it against the code and drafts an answer. The other remembers what was said on calls and gets us ready for the next one, so we turn up knowing what we promised. A person approves everything and sends every reply."
 - title: "Playbooks and customer data"
-  text: "I wrote down how I think customer work should run, from the first meeting and the trial to onboarding, health checks and renewals, so it doesn't depend on who happens to look after the account. I also pull support tickets, notes and meeting history together, so we can spot an account that's drifting before it's too late."
+  text: "I wrote down how I think customer work should run, from the first meeting and the trial to onboarding, health checks and renewals, so it doesn't depend on who happens to look after the account. I also pull notes, meeting history and open issues together, so we can spot an account that's drifting before it's too late."
