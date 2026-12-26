@@ -2,7 +2,7 @@
 title: "My demonised dilemma"
 description: "I want a small government and equal rights for everyone. Whichever one I mention first, somebody gets annoyed."
 date: 2026-12-24
-weight: 14
+weight: 15
 side: b
 ---
 
