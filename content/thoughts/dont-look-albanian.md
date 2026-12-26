@@ -6,7 +6,11 @@ weight: 13
 side: b
 ---
 
-I wouldn't describe myself as much of a victim. I've been lucky, and most of the places I've lived in or passed through have been open and accepting. But I'm Albanian, and that has come with a few conversations.
+I wouldn't describe myself as much of a victim of racism. There were the odd times, like being called Osama bin Laden in Scotland, or "Egyptian" by one of the delinquents at my high school. I don't know what was meant to be wrong with that one anyway, Egyptians are awesome.
+
+Luckily Britain, where I grew up, has been one of the more tolerant and accepting places I've known. I bet I saw more racism from my central European classmates at university. I do fear that might change, with how xenophobic things are getting in general.
+
+Still, I'm Albanian, and that has come with a few conversations.
 
 In the 90s we were the boat people. We were the mass migration into Europe, the undesirables, the thing politicians promised to do something about. Then came the war in Kosovo, which [drove out more than 850,000 Albanians](https://www.hrw.org/reports/2001/kosovo/undword-03.htm) in a few months, and there were even more of us looking for somewhere to go.
 
