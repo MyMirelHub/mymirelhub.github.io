@@ -8,7 +8,7 @@ side: b
 
 I wouldn't describe myself as much of a victim. I've been lucky, and most of the places I've lived in or passed through have been open and accepting. But I'm Albanian, and that has come with a few conversations.
 
-In the 90s we were the boat people. We were the mass migration into Europe, the undesirables, the thing politicians promised to do something about. Then came the war in Kosovo, when Serbian and Yugoslav forces [drove out more than 850,000 Albanians](https://www.hrw.org/reports/2001/kosovo/undword-03.htm) in a few months, and there were even more of us looking for somewhere to go.
+In the 90s we were the boat people. We were the mass migration into Europe, the undesirables, the thing politicians promised to do something about. Then came the war in Kosovo, which [drove out more than 850,000 Albanians](https://www.hrw.org/reports/2001/kosovo/undword-03.htm) in a few months, and there were even more of us looking for somewhere to go.
 
 ## The part we earned
 
