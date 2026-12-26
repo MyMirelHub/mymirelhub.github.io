@@ -1,5 +1,5 @@
 - title: "Architecture"
-  text: "Design reviews, reference designs and migrations for distributed systems. I like working out the trade-offs with a team and writing down why we chose what we chose."
+  text: "Design reviews, production best practices and migrations for distributed systems. I like working out the trade-offs with a team and writing down why we chose what we chose."
   tools: "Event-driven systems, durable workflows, actors, state and messaging, multi-tenancy"
 - title: "AI agents"
   text: "I help teams design agents and workflows that can fail halfway and carry on, with clear limits on what an agent can reach. I build them for my own job too."
