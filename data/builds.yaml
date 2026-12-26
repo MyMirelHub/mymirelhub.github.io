@@ -1,5 +1,5 @@
-- title: "Demos"
-  text: "I like a demo where you can break things yourself. I've built or worked on ones where you kill servers while AI agents move money between accounts, cap what an agent can spend and watch it stop halfway, or tamper with an agent's records and see it get caught. They're for people who have seen an agent work once and want to know what it does on a bad day."
+- title: "Demos and workshops"
+  text: "I like a demo where you can break things yourself. For a recent developer workshop I built a small set of services where you take one down and watch the retries and the circuit breaker deal with it, or swap Redis for Kafka without touching the code. I've also built or worked on ones where you kill servers while AI agents move money between accounts, or cap what an agent can spend and watch it stop halfway."
 - title: "Agents for my own job"
   text: "I'm building two for our customer team. One takes a technical question, checks it against the code and drafts an answer. The other remembers what was said on calls and gets us ready for the next one, so we turn up knowing what we promised. A person approves everything and sends every reply."
 - title: "Playbooks and customer data"

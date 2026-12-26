@@ -5,13 +5,14 @@
   dates: "2025 to now, remote"
   points:
     - "Architect for a portfolio of enterprise accounts running Dapr for durable workflows and AI agents, looking after both the technical and the commercial side."
-    - "Run architecture reviews and workshops on workflows, actors, messaging, migrations, security and observability."
+    - "Run architecture reviews on workflows, actors, messaging, migrations, security and observability."
+    - "Run hands-on workshops for customers' developers, most recently on moving logins, retries and tracing out of application code and into the platform."
     - "Before the sale, run discovery and demos, and own the technical side of the deal."
     - "After it, run onboarding and health reviews, own renewals and retention, and bring growth opportunities to the account executives."
     - "Work with customers in Europe, Asia and North America, from the developers to the people who decide on the renewal."
     - "Act as a technical product manager for customer needs, write design proposals, and fix some of the problems in Dapr myself."
     - "Lead on serious production incidents, bringing the customer and engineering together until they're solved."
-    - "Build demos, hands-on examples for customers' developers, and AI agents that help our own team prepare."
+    - "Build demos, and AI agents that help our own team prepare."
 - id: pgs
   company: "PGS / TGS"
   role: "Platform Engineer"
