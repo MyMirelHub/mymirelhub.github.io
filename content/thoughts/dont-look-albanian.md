@@ -28,6 +28,8 @@ I do think that if you want things to get better for your people, you can't deny
 
 Personally, I don't know, I see myself more as a child of the world. I run raves, and we take everybody, whatever they believe, wherever they're from and whoever they love. More often than not, nationality feels like an archaic idea to me.
 
+![Smiling stick figures of every colour holding hands all the way around the earth](../photos/everyone.svg)
+
 ## The compliment
 
 What I've had myself is the softer kind of racism. The one I've often heard is "you don't look Albanian to me". They think they're being nice. What I hear is that they had a picture in their head of what an Albanian is, it wasn't a good one, and I've been let off. It's how you'd praise a well-dressed pet.
